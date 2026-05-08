@@ -1,0 +1,65 @@
+RLVER Multi-Dimensional Reward — Work Division
+
+Project: Beyond Scalar Emotions: Multi-Dimensional Reward
+         Decomposition for Empathetic RL Agents on Compact LLMs
+
+Team:
+  1. Nrupendra      (U23AI055) — Team Leader
+  2. Vidwath Kumar   (U23AI067)
+  3. Tarun           (U23AI063)
+
+PERSON 1 — NRUPENDRA
+
+Code:
+  - src/train_grpo.py       (Custom Multi-Turn GRPO Trainer)
+  - src/dataset.py           (Data loading & prompt construction)
+
+Experiments:
+  - Run Baseline experiment       (alpha=1.0, beta=0, gamma=0, delta=0)
+  - Run Emotion-Dominant experiment (alpha=0.5, beta=0.2, gamma=0.2, delta=0.1)
+
+Paper:
+  - Introduction
+  - Methodology (GRPO algorithm, multi-turn training, LoRA config)
+  - Conclusion & Future Work
+
+Presentation:
+  - Slides 1–4 (Title, Motivation, RLVER Overview, Architecture)
+
+PERSON 2 — VIDWATH KUMAR
+
+Code:
+  - src/rewards.py           (All 4 reward functions)
+  - src/evaluate.py          (SAGE eval + EmpatheticDialogues eval)
+
+Experiments:
+  - Run Equal-Weights experiment  (alpha=0.25, beta=0.25, gamma=0.25, delta=0.25)
+  - Run Best-Of experiment        (alpha=0.4, beta=0.4, gamma=0.1, delta=0.1)
+
+Paper:
+  - Results (Tables 1 & 2)
+  - Discussion & Trade-off Analysis
+  - Ablation Study
+
+Presentation:
+  - Slides 5–8 (Reward Functions, Training Pipeline, Results, Findings)
+
+PERSON 3 — TARUN
+
+Code:
+  - src/sage_simulator.py    (SAGE Simulator + LocalLLM wrapper)
+  - scripts/                 (All 8 SLURM/setup scripts)
+  - configs/                 (All 4 YAML config files)
+  - requirements.txt
+
+Experiments:
+  - Generate opening messages for all 500 profiles
+  - Run all evaluations (base model + 4 trained models)
+
+Paper:
+  - Related Work
+  - Architecture & Model Selection
+  - HPC Setup & Experimental Setup
+
+Presentation:
+  - Slides 9–12 (Ablation Diagram, Comparison, Discussion, Conclusion)
