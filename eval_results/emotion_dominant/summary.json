@@ -1,0 +1,22 @@
+{
+  "sage_multiturn": {
+    "mean_emo_point": 7.52,
+    "std_emo_point": 10.44076625540482,
+    "median_emo_point": 5.0,
+    "success_rate": 0.0,
+    "failure_rate": 0.84,
+    "mean_turns": 3.2,
+    "num_profiles": 50
+  },
+  "empathetic_dialogues": {
+    "mean_empathy_total": 0.005,
+    "mean_length": 182.3,
+    "mean_length_score": 0.85965,
+    "num_samples": 200,
+    "mean_empathy_validation": 0.0,
+    "mean_empathy_emotional_support": 0.005,
+    "mean_empathy_active_listening": 0.0,
+    "mean_empathy_perspective_taking": 0.0,
+    "mean_empathy_constructive": 0.0
+  }
+}

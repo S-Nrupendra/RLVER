@@ -1,0 +1,69 @@
+Dataset link: https://drive.google.com/drive/folders/162O2MeWqXTipNwABQHr7CGgKxetec2s4?usp=sharing
+
+
+Overview
+- Source files that load or prepare the dataset:
+  - src/dataset.py — functions: `load_profiles()`, `prepare_training_dataset()`, `generate_openings()`
+  - src/train_grpo.py — imports `load_profiles`, `generate_openings`, and uses them to build training pairs
+  - src/evaluate.py — loads test profiles via `load_profiles()` for evaluation
+
+Files in this repo (data/)
+- data/train_profile.jsonl   — training profiles (original RLVER: 500 profiles)
+- data/test_profile.jsonl    — test profiles (original RLVER: 100 profiles)
+- data/train_openings.jsonl  — generated opening messages (created by `generate_openings`)
+- data/empathetic_dialogues_test.csv — external ED benchmark used for evaluation (pre-cached)
+
+Where dataset is read/used in code
+- `src/dataset.py::load_profiles(jsonl_path)`
+  - Reads a JSONL file line-by-line and returns a list of profile dicts.
+  - Called directly from `src/train_grpo.py` and `src/evaluate.py`.
+
+- `src/dataset.py::generate_openings(profiles, sage_llm, output_path)`
+  - Uses the SAGE simulator to pre-generate a `{"id": <profile_id>, "opening": <text>}` JSONL entry per profile.
+  - Meant to be run once before training (train script supports `--generate_openings`).
+
+- `src/dataset.py::prepare_training_dataset(profile_path, openings_path, ...)`
+  - Builds a HuggingFace `Dataset` of records with a `prompt` column (chat-format messages) and metadata.
+  - If `openings_path` exists it uses the generated openings; otherwise it uses `first_talk` from profiles when available.
+
+- `src/train_grpo.py` (main flow)
+  - Loads `train_profiles` from the config `data.train_profiles` via `load_profiles()`.
+  - Loads pre-generated openings from `data/train_openings.jsonl` into `openings_map`.
+  - Builds `training_pairs = [(profile, opening), ...]` for profiles that have openings.
+  - Optional subsampling: config key `training.max_train_samples` can limit the number of profiles used.
+  - If `--generate_openings` is provided, the script will run `generate_openings()` and exit.
+
+Full vs partial dataset
+- By default the code uses whatever profiles are present at `data/train_profile.jsonl` (this is the "full" dataset for this project; README documents 500 training profiles and 100 test profiles).
+- The code supports explicit subsampling via `training.max_train_samples` in the YAML config. If that key is set (e.g. baseline.yaml sets `max_train_samples: 150` for time-budget experiments), a random sample of that many profiles is used instead of the full file.
+- Whether you train on the full dataset therefore depends on the config you pass to `python -m src.train_grpo --config <yaml>`: remove or set `max_train_samples: null` (or a value >= number of profiles) to use all profiles.
+
+How training is performed (high-level, code-level)
+- Training driver: `src/train_grpo.py::main()` constructs `training_pairs` and calls `MultiTurnGRPOTrainer.train(training_pairs)`.
+- Per-step generation and learning (GRPO specifics):
+  - For each sampled profile in a batch, the trainer generates `num_generations` full multi-turn rollouts (config `training.num_generations`).
+  - Each rollout runs up to `reward_turns` agent turns (config `training.reward_turns`).
+  - The trainer records token-level log-probabilities for ALL agent response tokens in ALL turns (see `_compute_log_probs()` and `_build_agent_mask()`).
+  - Rewards: composite reward computed from emotion (terminal SAGE emotion point) plus optional sub-rewards (coherence, empathy, length) scaled by config reward weights (`reward.alpha`, `reward.beta`, `reward.gamma`, `reward.delta`).
+  - GRPO advantage: rollouts are grouped per profile, advantages normalized within each group (adv = (r - mean)/std) — this is the Group Relative Policy Optimization step.
+  - Policy update: compute a PPO-like clipped policy gradient over ALL agent tokens, add KL penalty vs reference (via `kl_coeff`) — LoRA adapters are disabled to compute reference log-probs when needed.
+  - Optimization: gradients accumulated according to `training.gradient_accumulation`; optimizer is AdamW; LR scheduler is linear warmup (`warmup_ratio`) with `get_linear_schedule_with_warmup`.
+  - Checkpoints: saved to `output_dir` every `training.save_steps` steps; final model saved as `final_model`.
+
+Key config keys to control dataset & training (examples in configs/baseline.yaml)
+- `data.train_profiles` — path to profiles JSONL
+- `data.openings_path` — path to pre-generated openings JSONL
+- `training.max_train_samples` — subsample size (if set)
+- `training.batch_size`, `training.gradient_accumulation`, `training.num_epochs` — control effective optimizer steps
+- `training.num_generations` — rollouts per profile (group size for GRPO)
+- `training.reward_turns` — number of turns per rollout
+- `training.kl_coeff`, `training.clip_range` — policy update regularization
+- `reward.alpha/beta/gamma/delta` — composite reward weighting
+
+Notes & practical tips
+- To generate openings first: run `python -m src.train_grpo --config configs/baseline.yaml --generate_openings` (this uses the SAGE simulator and writes `data/train_openings.jsonl`).
+- To train on all profiles, ensure `training.max_train_samples` is unset or large enough in your config.
+- Evaluation uses `data/test_profile.jsonl` (profiles with `first_talk`) and the pre-cached EmpatheticDialogues file; no online downloads required at runtime if data files are present.
+
+
+---

@@ -1,0 +1,66 @@
+# ╔═══════════════════════════════════════════════════════════════════════╗
+# ║  RLVER Multi-Dim — BEST-OF (Emotion + Coherence balanced)           ║
+# ║  R = 0.4*R_emo + 0.4*R_coh + 0.1*R_emp + 0.1*R_len                 ║
+# ╚═══════════════════════════════════════════════════════════════════════╝
+
+run_name: "rlver_best_of"
+seed: 42
+
+model:
+  name: "Qwen/Qwen2.5-1.5B-Instruct"
+
+lora:
+  r: 16
+  alpha: 32
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+  dropout: 0.05
+
+sage:
+  model_name: "Qwen/Qwen2.5-7B-Instruct"
+  load_in_4bit: true
+  max_new_tokens: 400
+  temperature: 0.5
+
+nli:
+  model_name: "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
+
+# ── Reward weights: BEST-OF ──
+reward:
+  alpha: 0.4
+  beta: 0.4
+  gamma: 0.1
+  delta: 0.1
+
+data:
+  train_profiles: "data/train_profile.jsonl"
+  test_profiles: "data/test_profile.jsonl"
+  openings_path: "data/train_openings.jsonl"
+
+training:
+  use_think: false
+  reward_turns: 3
+  max_train_samples: 150
+  num_epochs: 1
+  batch_size: 2
+  gradient_accumulation: 8
+  learning_rate: 1.0e-5
+  max_completion_length: 256
+  clip_range: 0.2
+  num_generations: 3
+  generation_temperature: 0.7
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  kl_coeff: 0.04
+  logging_steps: 1
+  save_steps: 50
+  save_total_limit: 3
+  report_to: "wandb"
+
+output_dir: "outputs/best_of"

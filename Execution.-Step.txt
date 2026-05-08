@@ -1,0 +1,17 @@
+# Step 1: Create environment (login node)
+bash scripts/setup_env.sh
+
+# Step 2: Download all models (login node, needs internet)
+bash scripts/download_models.sh
+
+# Step 3: Generate opening messages (GPU node)
+sbatch scripts/generate_openings.sh
+
+# Step 4: Run experiments (GPU node, can run in parallel)
+sbatch scripts/run_baseline.sh
+sbatch scripts/run_equal_weights.sh
+sbatch scripts/run_emotion_dominant.sh
+sbatch scripts/run_best_of.sh
+
+# Step 5: Evaluate all checkpoints (GPU node)
+sbatch scripts/run_evaluate.sh

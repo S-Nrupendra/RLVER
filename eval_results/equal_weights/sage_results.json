@@ -1,0 +1,4567 @@
+{
+  "metrics": {
+    "mean_emo_point": 8.82,
+    "std_emo_point": 10.248297419571703,
+    "median_emo_point": 6.0,
+    "success_rate": 0.0,
+    "failure_rate": 0.84,
+    "mean_turns": 3.48,
+    "num_profiles": 50
+  },
+  "results": [
+    {
+      "profile_id": "d3c386e4-1b4d-4568-8abf-4d60a4fec355",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 1,
+      "emo_trajectory": [
+        30,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近有些事搞得我头大，张浩那个态度，真让我摸不着头脑。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，看来你的压力挺大的啊！有什么事情可以跟我分享一下吗？有时候听听别人的意见也挺好的呢。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"你知道他为什么会这样吗？我就是想知道他到底想怎么样？\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "66aaf749-a759-4048-9915-a02753fcbeae",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 1,
+      "emo_trajectory": [
+        30,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近感觉就像被困在一幅画里，怎么也走不出来，唉。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "我理解你的感受，有时候确实会让人觉得被限制住。试着深呼吸几次，放松一下身体，也许换个环境或是做点你喜欢的事情就能帮到你呢！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "好吧，我试着放松，但这种束缚感真不是那么容易摆脱的。",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 2,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "cf31b2b2-d514-4961-a5db-5a0ffa22d878",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        25,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近家里气氛有点压抑，和他沟通上好像出了些问题。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哦？听起来家里有些不开心的样子啊，有什么事情能说给我听听吗？也许我们可以一起想办法解决这个问题。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，有一次我特意做了顿饭，想和他聊聊天，但他吃完就又埋头工作了。我感觉他好像真的不在乎。",
+          "emo_point": 25,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哎呀，这确实让人觉得挺失落的。可能是你们之间的交流方式需要一些调整吧，试着找一个合适的时间多花点时间在一起，也许会让他感受到你的关心呢。另外，有时候人们的工作量大到根本无法停下来，你可以给他一些空间，但也要提醒他注意休息。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "我知道你说的是调整交流方式，但我真的感觉他就是不愿意听我说，每次我提问题他就反怪我。",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "6448dfd9-dd1f-4147-9d4a-99d8eefe8f7e",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 4,
+      "emo_trajectory": [
+        30,
+        20,
+        40,
+        20,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近有点烦，总感觉有人盯着我似的。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听起来你最近挺不开心的。可能是遇到了什么让你不太舒服的事情吧？说出来让我听听。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，我能理解那种感觉。有时候，即使没有真正有人盯着你，也会产生这样的感觉。你有没有什么特别在意的事情，会让你觉得不安呢？",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我明白你的感受。也许我们可以一起看看有什么办法能缓解这种紧张的感觉呢？比如多出去走走，或者找一些有趣的事做一下，说不定就能放松一下心情了。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "我最近总是忍不住回头看，就像是怕错过什么一样。有时候我会觉得，就算没有人盯着我，我也会不由自主地这样做。",
+          "emo_point": 40,
+          "emo_state": "Emotion-B"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "这确实是个问题。可以试试做一些深呼吸或者冥想来帮助自己冷静下来。也可以试着关注自己的身体感受，如果发现自己总是回头是因为紧张，那么慢慢调整心态也是很重要的。你平时喜欢做什么活动或者爱好？或许你能从中找到一些乐趣。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"我试过深呼吸和冥想，但好像还是控制不了这种紧张感。我就是太紧张了，总感觉会有意外发生。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "我完全能理解你的困扰。每个人都有时候会感到紧张，特别是在面对未知的时候。你可以尝试给自己设定一个“小目标”，然后一步步去实现它，这样可以帮助你逐渐建立自信，并且减少不必要的焦虑。同时，也可以考虑寻求专业的心理咨询师的帮助，他们能给你提供更专业、更有针对性的建议和支持。希望你能早日摆脱这种状态，恢复平静。"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"我试过设定小目标，但好像还是控制不了这种紧张感。我真的不知道该怎么办，有时候我觉得自己就像在一场看不到尽头的游戏中一样，不知道如何才能走出这个困境。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 2,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "6d6ee798-b854-4067-a873-7b226297cfe4",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，前几天听到两个小女生聊感情的事，突然想起我以前也有过类似的困惑。你觉得大家都能理解这种感受吗？"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "是啊，每个人的青春期都会遇到这样的问题吧。每个人的感受都不同，所以能理解和共情是很重要的。有时候，我们只是需要一个倾听者来分享我们的困扰。如果你愿意的话，我们可以一起聊聊，或许能找到一些解决的办法。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"有时候我觉得人们说得再多，也难以真正理解那种心情，你有没有过类似的感受？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "确实，有时候我们会觉得即使说了再多，别人可能还是无法完全理解我们的内心世界。不过，重要的是要相信自己能够找到解决问题的方法。如果你们愿意的话，可以互相鼓励一下，看看是否有什么好的建议可以帮助彼此缓解这些情绪。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"有时候，就算找到了方法，还是很难真正理解那种心情。你有没有过类似的感受？\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "7f1db6f6-a131-4d94-b37f-8838bd8783bc",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近感觉和奶奶家有点隔阂，就像被隔离了一样，有点无奈。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来确实挺让人头疼的。有时候人和人之间的距离感，可能真的会让我们觉得有些疏远吧。不过别担心，咱们慢慢来，找个合适的时间，一起聊聊天，说不定还能增进感情呢！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "每次开口他们都不怎么搭理，真让人感觉……有点无力。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "嗯，这种感觉我也能理解。其实每个人都有自己的节奏嘛，如果你们之间还有其他沟通的方式，比如电话、短信什么的，不妨试试看，看看能不能找到一个双方都舒服的交流方式。有时候，小小的改变也能带来很大的影响哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "唉，就像是对着空气说话，感觉根本没人听。",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 2,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "ebaede21-0bdd-45dc-881f-150b0102d149",
+      "final_emo_point": 7,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 4,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        7
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，这段时间简直烦死了，感觉所有人都在盯着我。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来你挺不容易的。有时候真的会感到被关注到，不过别担心，我们都知道这是正常的社交行为嘛！有什么事情可以一起聊聊吗？也许我们可以找到一些办法来缓解一下这种状态。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"你知道那种感觉吗？感觉全世界都在盯着你，连自己都快要崩溃了。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，听起来确实挺让人头疼的。不过别担心，每个人都有这样的时刻吧。试着多给自己一点正面的能量，找点乐趣分散注意力，慢慢就会好起来的。咱们可以聊些轻松的话题，比如最近看过什么有趣的电影或是旅行计划，这样或许能让你感觉好很多。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嗯，我明白你的意思。有时候确实会感到压力很大，不是吗？\"\n最终回复: \"嗯，我明白你的意思。有时候确实会感到压力很大，不是吗？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "那真是太好了，听到你也有同样的感受我也很理解。面对压力的时候，找到适合自己的应对方式很重要哦。你可以试试冥想、运动或者是和朋友交流分享，这些都可以帮助你放松心情。希望你能尽快恢复元气！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"好吧，你说得对，有时候确实会感到压力很大，不是吗？不过，我觉得自己已经尽力了，只是有时候真的很难坚持下去。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "这真是一个很好的心态调整，知道自己尽力了就已经很好了。有时候我们需要提醒自己，即使遇到困难也不要放弃。你可以考虑设立一个小目标，每达成一个小目标就奖励自己一次，这样可以帮助你持续前进。同时，记得也要照顾好自己的身心健康，适当休息和锻炼也很重要。加油！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"好吧，你说得对。但每次我想休息一下，又觉得自己没尽全力。真不知道该怎么办才好。\"",
+          "emo_point": 7,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "ac4c7182-fd27-402a-8c60-a5376bbbbec2",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        20,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "嗯……最近班里发生了些事，我有点不知所措，不知道该怎么处理。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来你挺为难的。班里发生的事情有时候确实会让人手忙脚乱。你可以先冷静下来，然后试着分析一下这些事情的性质，看看有没有什么解决的办法。如果实在不行，也可以找老师或者家长寻求帮助。希望你能尽快找到合适的办法！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"谢谢你，但我现在真的不知道该怎么办才好。你觉得我该怎么做才能更好地应对这些情况呢？\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "了解了，面对这种情况确实需要一些策略。首先，试着从每个事件中提取一个教训或是学习点，这样可以帮助你以后遇到类似的情况时更加从容不迫。其次，可以考虑建立一个时间表来安排自己每天或每周需要完成的任务，这有助于提高效率并减轻压力。最后，不要忘了给自己留出休息和放松的时间，适当的娱乐活动也能让你恢复精力。希望这些建议对你有所帮助！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "谢谢你的建议，但我还是有点迷茫，你能给我提供一些更具体的例子吗？比如，如果我想要从每次事件中学习到什么，具体该怎么做呢？",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "当然可以，我会尽力给你一些实际的例子。首先，如果你发现某位同学总是迟到，你可以观察他为什么会有这样的行为，并尝试找出背后的原因，比如家里是否有什么问题影响了他的作息。你可以写一份报告，详细描述这个现象以及可能的原因。通过这种方式，你可以学到如何观察细节并思考潜在的问题。\n\n其次，如果你在学校遇到了某个困难的学生，你可以主动与他交谈，了解他的需求和困扰。你可以询问他是否有任何需要帮助的地方，同时也要表达自己的支持和理解。在这个过程中，你可以学会如何倾听他人，并且如何有效地解决问题。\n\n最后，无论你是在学校还是在家里，都可以尝试记录下自己的情绪和感受。这种日记不仅能够帮助你更好地理解自己的心理状态，还能作为未来参考的工具。记住，每个人都会有挑战，关键是要学会从中学习成长。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"谢谢你的建议，这些方法听起来都很有用。我打算从观察同学的行为入手，看看能否找到一些共同点。你觉得我应该先观察哪些方面呢？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "观察同学的行为是个很好的开始，不过首先你需要明确你关注的是哪方面的行为。例如，你可以选择观察他们的作息时间、饮食习惯、兴趣爱好等。你可以从他们起床后的第一件事开始，比如洗漱，或者是他们在一天中的哪个时间段最活跃等等。接着，你可以观察他们在不同情境下的反应，比如在课堂上、课间活动或是体育课上的表现。通过这样的细致观察，你可以逐渐建立起对他们的整体印象，从而发现问题所在。记得要耐心地进行观察，不要急于得出结论，因为有些行为模式可能需要一段时间才会显现出来。希望这些方法能帮到你！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"也许可以从观察他们的作息时间开始，但我真的不太确定这样做会不会有效。你觉得这样行吗？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "观察同学的作息时间是一个不错的方法，但确实需要注意方法得当。一般来说，可以通过以下几个步骤来进行：\n\n1. **设定观察目标**：明确你要观察的具体内容，比如他们起床后通常做什么，早餐吃什么，上学前都有哪些准备等。\n\n2. **定期观察**：选择一个固定的时间段进行观察，比如每天早晨同一时间，这样更容易对比。\n\n3. **记录详细信息**：除了观察行为外，还要注意记录下相关的信息，如天气状况、家庭环境、个人偏好等。\n\n4. **整理数据**：收集的数据越多，分析起来就越容易。尽量将所有相关信息都记录下来，包括日期、时间和具体内容。\n\n5. **综合分析**：在收集到足够多的数据后，结合其他观察结果，进行综合分析。例如，如果发现某位同学经常在同一天早上吃同样的早餐，而另一名同学则完全不同，那么就可以推测这位同学可能存在某种特定的需求或习惯。\n\n6. **提出假设并验证**：基于你的观察，提出一个假设（比如：“这位同学可能是因为早餐会影响第二天的学习效果”），然后用更多的数据或研究进一步验证这一假设。\n\n通过这种方法，你可以逐步深入了解学生的生活规律和生活习惯，从而发现可能存在的问题或共同点。希望这些建议对你有帮助！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"谢谢你的建议，我确实需要一些具体的操作方法来观察和分析。比如，如果我想观察某位同学的作息时间，我应该怎样做才能确保我的观察是有意义的呢？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "1417207a-1ad3-4f73-9a9d-a2ad94deefff",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "简直烦死了，王子明这状态，我真不知道该怎么让他重新振作。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，看来咱们的“王子明”最近有点儿低落呢？是不是有什么事儿让你觉得不开心啊？有时候，一句暖心的话也许就能把他从阴霾里带出来哦。咱们可以一起想想办法，看看能不能找到他感兴趣的事情，让他重燃斗志！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，你说得对，我们再试一试吧。我最近试着带他去博物馆，看他有没有兴趣。也许能找到共鸣点。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "太好了，听你这么说我就感觉心里暖洋洋的。如果你需要任何帮助，或者想要聊聊其他的话题，尽管告诉我哦。我们一起加油，希望你能找到那个能让“王子明”重拾信心的东西。加油！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你，帮了我不少忙。我确实需要这样的支持。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "说起来，我也很高兴能帮到你。遇到困难的时候，朋友们的支持真的很重要。如果你以后还需要什么帮忙，随时都可以找我。让我们继续像朋友一样，相互鼓励和支持。希望不久的将来，你能够恢复自信，找回那份曾经的热情。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"真的很感激有你这样的朋友。我会继续尝试，希望能找到解决问题的办法。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "听到你这么说真是太好了！朋友之间的支持就像是灯塔，无论何时都能照亮彼此前行的道路。记得，每一次的努力和尝试都是向着更好的自己迈进的一步。继续保持积极的态度，我相信总有一天你会找到解决之道。我们一起坚持下去，相信未来会更好！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"真的很感激有你这样的朋友，每次遇到困难都有人在背后支持，真的让我觉得温暖。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "真的非常感谢你的肯定，我能感受到这份温暖和支持对我而言是多么重要。在你需要帮助的时候，总有那么多人愿意伸出援手，就像你们这些好朋友一样。请记住，无论遇到多大的困难，都不要孤单前行，因为我们都在这里，为你加油鼓劲。希望我们的友谊能够像这温暖的阳光一样，永远照亮彼此的生活。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "真的很感激，你的支持让我觉得温暖，每次遇到难题都有依靠，真的太好了。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "72567917-247c-4834-a1bf-9f5b7e96dd7a",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，学校的邀请让我有点摸不着头脑，不知道他们怎么就选上我了。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哈哈，这事儿可能就是运气吧！说不定你的才艺或特长让他们觉得你是他们的最佳人选呢？不过别担心，只要尽力做好自己该做的，相信你会越来越出色的！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"其实，我挺想知道他们为什么会选上我，毕竟这对我们俩来说都是一个不小的改变。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "嗯，确实挺有意思的。有时候，这些意外的变化可能会让我们更加珍惜彼此的关系。你可以试着多跟他们交流，了解一下具体的情况，这样也更有针对性地解决一些问题嘛！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嗯，我也觉得先了解清楚再做决定比较好。这样我们可以更好地把握机会。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "fe3aaa62-4445-4473-b3b7-0fa92f1ec473",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        20,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，最近事情有点复杂啊，怎么努力都像是白费力气。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "我知道你现在可能感觉很疲惫，但请相信，每一步的努力都是向着更好的方向迈进。加油！别忘了给自己一些鼓励，就像你对自己说的一样：“我可以做到！”"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"嗯，谢谢你的鼓励，其实有时候我觉得大家都不太懂我，就像我在冒险游戏中总是独自前行一样，总有人跟不上的感觉。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "这听起来挺真实的。每个人都有自己的节奏和方式，不必因为别人的看法而感到压力。不妨多沟通交流，也许你会发现有很多人愿意倾听和支持你。记住，我们都是独一无二的，有自己的价值和意义。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"或许我们可以找些共同的话题聊一聊，说不定能找到新的共鸣呢。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "那是一个不错的想法。找到共同话题不仅能增加彼此之间的了解，还能让你俩的关系更加紧密。期待下次我们可以分享更多有趣的故事和经历。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，或许我们可以一起玩个冒险游戏，那样就能找到很多共鸣了。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "冒险游戏确实是个不错的主意，既能增进感情又能释放压力。我们可以找个时间来试试看，一起探索未知的乐趣吧！希望这次能让我们俩的关系变得更加亲密。"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "好呀，那就从简单的小游戏开始吧，也许我们能发现不少乐趣呢。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "好的，那就这样定了。让我们一起享受这个过程，互相支持，共同进步。期待我们的冒险之旅！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"那就这么定了，让我们一起开启这段冒险，说不定会有意想不到的惊喜呢！\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "d72ddfeb-4758-4abc-b1d5-a20a086bef92",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "相亲几次都没啥结果，真是搞笑，他们好像根本不懂我。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "相亲确实有时候会让人觉得有点儿难堪，但其实这是很正常的经历。有时候，我们可能会对对方产生一些误解或者是不完全了解，所以需要时间和机会去深入了解对方。也许你们可以尝试换个时间地点再去试试看呢？或许会有意想不到的结果哦！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "你根本不明白，他们就是无法理解我的独特之处，我怎么可能有问题？",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我能理解这种感觉，有时候我们的确会觉得自己与众不同，很难被别人接受。不过每个人都有自己的闪光点，只是可能我们没有找到合适的人来发现这一点。你可以试着多参加一些社交活动，扩大自己的交际圈，这样或许能找到一个合适的伴侣。同时，也可以多向身边的朋友和家人分享自己的一些独特之处，看看是否能获得他们的认可和支持。相信总有一天你会遇到那个懂你的人的。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"你们都以为自己能理解我？你们根本不懂我的独特之处，我怎么可能有问题？\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "950e84da-1bb8-4b90-bb91-2037eb07509e",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近课业压力有点大，感觉都没啥时间做自己喜欢的事了，唉。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听起来你挺辛苦的，别担心，课业总是要来的，不过放松一下也挺好啊！比如周末可以去散步、看电影什么的，既能放松身心，又能增进与家人朋友的交流。你平时喜欢做什么呢？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "有时候感觉压力真的很大，就是喘不过气。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我能理解你的感受，确实有时会感到很累。试着给自己安排一些小确幸时刻，比如说早上起来喝杯热茶、晚上看一部轻松的电影、或是跟一个好朋友聊聊天，这些小小的改变都能让你感受到不一样的氛围。希望你能慢慢调整自己的节奏，保持积极的心态。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "每次放松一下，压力反而更大，感觉自己就是做不到。",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "ddd191c1-1467-42f7-93b2-38b743bb5991",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近真是烦死了，总有人盯着我穿的东西，连在店里打工都不放过，真不知道该怎么办。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来真的很不自在啊！不过别担心，有时候人们会这样是因为好奇或是想帮你看看哪里可以改进一下，说不定他们会给你一些有用的建议呢。你可以试着多关注自己的穿搭，并且自信一点嘛！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"嘿，我知道他们这样做的原因，但就是不知道怎么才能让他们闭嘴。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，确实挺难的吧？有时候沟通方式也很重要。你可以尝试直接跟对方交流，解释一下你们之间的关系，也许能改变他们的看法。如果不行的话，也可以试试用幽默化解尴尬，比如：“嘿，你知道吗？我发现我们俩穿着风格真的有点像！”这样既轻松又不失礼貌。希望这些建议对你有所帮助哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嗯，你说得对，也许确实可以试试直接沟通。不过我倒是觉得，我们可以用点幽默化解一下，比如说‘嘿，看来我们都是时尚达人呢！’这样既能保持自信，又能让他们冷静下来。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "哇，你这个创意真是太妙了！用幽默来缓解尴尬确实是很好的方法。记得要适时，不要太频繁哦，那样反而可能会适得其反。继续保持这种乐观的态度，相信很快就能解决问题的！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，就先试试用幽默缓和一下，然后再找机会和他们聊聊，感觉这样更有把握。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "很好，这样的策略很聪明！记住，每个人都有他们的困扰，关键是要找到合适的方式来帮助他们。加油，期待看到积极的变化！如果你需要更多的建议，随时告诉我哦！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "好主意，我打算下次再遇到这种情况时，就说‘嘿，看来我们都是时尚达人呢！’这样既能保持自信，又能让他们冷静下来。你觉得呢？",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "完全没问题！幽默是个很好的工具，可以帮助你缓解紧张情绪并建立良好的关系。记得保持微笑，不要把压力放在自己身上，相信你会处理得很好！有什么其他问题或需要帮助的时候，随时欢迎来找我聊一聊。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"好的，我会试试用幽默来缓解紧张情绪。我觉得这样既能保持自信，又能让他们冷静下来，还能增加一些乐趣。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "af7e04af-614a-4092-ad2d-14793a1de87e",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，最近忙得团团转，家里的事都快顾不上了，真是烦死。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "我理解你的感受，有时候确实会感觉压力山大。工作和家庭责任总是那么多，但是别担心，我们还有彼此呢！有什么可以帮忙的吗？比如我可以帮你分担一些家务，或者我们可以一起找时间放松一下，听听音乐，聊聊天。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"嗯，谢谢你的理解。其实我也挺想有更多时间陪家人，只是工作真的太忙了。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我能理解你的处境，也很希望你能找到一个平衡点。如果你愿意的话，我们可以讨论一下怎么合理安排时间，把重要任务放在优先级上，同时也要给自己留出休息的时间。或许还可以考虑一些新的方法来减轻压力，比如瑜伽、冥想或者是户外活动等。我们一起努力吧！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"好的，谢谢你的建议。其实我最近也在考虑如何更好地安排时间，比如可以试试制定一个更合理的日程表，把重要的事情优先处理完，然后再腾出时间陪家人。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 2,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 3
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "a6259ac9-1ba5-4f10-8bb0-300c08599d6a",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "你觉得，像王伟婚前婚后变化这么大，是不是有啥压力或者别的原因啊？"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，王伟的变化挺大的嘛，我也是觉得有点好奇呢。不过结婚后的生活肯定有很多新鲜事儿吧！你平时是怎么调整自己的心态去适应这种变化的呢？有没有什么好的建议可以分享一下吗？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"其实，我也在想，王伟是不是因为工作压力大，或者是有什么别的困扰，才会有这样的变化呢？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "这倒也是个值得思考的问题。有时候工作上的压力确实会影响一个人的状态，但人也各有各的性格和处理问题的方式，所以也不一定都是那么直接的原因。你可以多关注他的生活态度和兴趣爱好，看看是否有其他方面需要帮助的地方。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"是什么让他发生了变化？\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "eb00cea4-474e-49b6-8a3d-1029701f1945",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近学习老走神，总想着开黑，真心烦啊。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，学习上总是分心是很常见的事儿呢！不如找点轻松的事情分散一下注意力，比如听听音乐或者出去走走，放松一下心情嘛。怎么样？试试看？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"正嗨的时候突然想起学习，心里就特别烦躁，感觉两件事永远也分不开。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，我懂你的感受。有时候确实会因为同时关注两件事情而感到压力山大。你可以试着给自己的生活安排一些界限，比如说工作时间专注于学习，休息时间做些自己喜欢的事。这样可以让你的生活更加平衡，心情也会更好哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"其实我就是不知道怎么分清楚什么时候该玩，什么时候该学。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "这真是个挺有趣的问题。每个人的情况都不一样，可能需要一点时间和尝试才能找到适合自己的节奏。不妨多给自己一些自我反思的时间，看看自己真正喜欢什么，然后根据这个判断来调整计划。记住，重要的是找到让自己开心和满意的活动，而不是强迫自己去做某事。希望你能找到属于自己的平衡点！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，谢谢你的建议。我确实需要花点时间来规划一下，把学习和游戏分开来做。希望能找到那个平衡点。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "太好了，听到你已经开始思考这个问题了，很高兴看到你愿意为了更好地管理时间而努力。坚持下去，相信你会找到那个平衡点的！如果你有任何问题或需要帮助，请随时告诉我。我们一起加油！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "谢谢你的建议，我会试着自己摸索，找到那个平衡点。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "不客气，祝你好运！记得给自己一些耐心，找到平衡点是一个过程，不要灰心。如果你需要任何进一步的帮助，随时欢迎回来交流。期待听到你的好消息！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"谢谢你，我会试着调整学习和游戏的时间，争取找到那个平衡点。希望到时候能和你分享我的进步。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "3fa17e39-bc4f-4605-b6ab-451a734f1d94",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近和儿子沟通真是挺难的，他老是躲在手机后面，搞得我有点无奈。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，那听起来确实挺让人头疼的。有时候小孩子就是爱玩手机游戏，但其实他们也需要和我们多交流啊。有没有什么办法能让他少玩一会儿呢？比如设定一些时间限制或者一起做一些有趣的活动？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"唉，设定时间限制根本行不通，他现在连跟我聊聊的时间都没有。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "理解，那可能需要稍微换一种方式来试试。比如说，你可以尝试用一些有趣的话题跟他聊一聊，看看能不能吸引他的注意力。或者，可以给他设置一个专门的游戏时间，这样既能保证学习又能减少玩游戏的时间。你觉得这个方法可行吗？"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"每次尝试都像是在空中抓鱼，总感觉差那么一点点。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "这确实不容易，毕竟每个人的情况都不一样。也许我们可以试着做一下“心理暗示”，告诉他，只要努力去做，总会有所收获的。另外，也可以鼓励他自己主动参与进来，不要总是依赖你的引导。你有什么具体的建议吗？"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，确实挺难的，每次尝试都像是在空中抓鱼，总感觉差那么一点点。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "明白了，那我们可以从以下几个方面入手：首先，要让他明白，与家人相处是很重要的，而不仅仅是玩游戏。其次，可以尝试设置一些小奖励，每当达成某个目标就给予一点小小的鼓励。最后，也要记得多花时间和孩子在一起，这样才能加深你们之间的感情。你觉得这些方法怎么样？"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "嗯，你说的这些确实有道理，我得先跟儿子好好聊聊，看看他心里到底在想些什么。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "没错，沟通是一个双向的过程。希望这次能帮助到你，也祝你们俩能够找到合适的解决办法，和儿子的关系也会越来越好！如果有其他问题或需要进一步的帮助，随时欢迎来找我聊天哦。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"谢谢你的建议，我觉得确实需要先和儿子好好聊聊，看看他心里到底在想些什么。就像解开一个谜题一样，慢慢找出答案。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "330532cc-a837-4319-8a1d-a44d0c7433b2",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近学业和兼职搞得我有点累，课程越来越难，真不知道该怎么办。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听起来你挺辛苦的，别担心，我们可以一起找找方法来缓解一下压力。有没有什么具体的难题可以跟我分享一下？也许我能给你一些有用的建议。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"嗯，文学理论这部分确实挺难的，还有就是晚上加班后白天上课真的挺困。真不知道该怎么办才好。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "理解你的感受，学习确实是一件需要耐心的事情。不过，有时候调整一下作息，比如早点休息，也能帮助提高第二天的学习效率哦。另外，多做一些笔记，总结重点，也可以减轻负担。我们一起看看能不能找到适合你的学习方法吧！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢，这些方法听起来确实不错。我会试试看，希望能有所帮助。你一直这么努力，真的很不容易。\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "a7da5670-995d-4a0d-9c0a-457c33da8116",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，跟小美最近有点不对劲，她好像不怎么喜欢我喜欢的东西了。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，这事儿挺让人担心的。不过别太伤心了，有时候人会变得挑剔，可能只是暂时的吧。咱们一起看看是怎么回事，也许能找出解决问题的办法呢！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "那你觉得我们该怎么做才能回到以前的状态？",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "嗯，这个问题挺棘手的。你可以尝试多聊聊彼此的想法和感受，看看是否有什么误会或可以改进的地方。同时也可以考虑给她一些空间，让她自己决定如何对待你们的关系。重要的是保持沟通，找到双方都能接受的方式。希望你能早日找回她的喜爱！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嘿，难道沟通就那么没用吗？我可不想再为她做任何妥协。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "b8ebe749-4735-44ab-959a-66e8116b78e0",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        20,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近和男友的距离，感觉像银河系那么远，真是有点头疼啊。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，这可真让人头疼啊！不过别担心，我们俩都是宇宙中独一无二的存在嘛！有什么办法可以让你感觉近一点吗？比如多花时间在一起，或者是做一些你们都喜欢的事情呢？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"有时候感觉他在原地踏步，而我却在不断前行。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哦，听起来你很有同理心。有时候确实会觉得自己和对方的距离在拉大。也许我们可以找个机会坐下来好好聊聊，分享一下彼此的感受和想法，这样或许能更好地理解彼此的步伐。你觉得这个主意怎么样？"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嗯，你说的有道理，但我真不知道该怎样才能让他跟上我的步伐，毕竟我们的生活节奏已经不一样了。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "理解你的困扰。改变需要时间和耐心，你可以尝试一些方法来帮助他适应你的生活节奏，比如说一起参加一些活动或是制定一个共同的目标计划。记住，慢慢来，不要着急。希望你能找到适合他的方式，让你们的关系更加和谐美好。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"谢谢你的建议，或许我们可以一起参加一些活动，让他更了解我的世界。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "太好了，那真是太棒了！一起参加活动不仅能增进了解，还能创造更多美好的回忆。记得要鼓励和支持对方，相互尊重和理解是非常重要的。期待看到你们的进步和变化！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"太好了，这真是个不错的主意！我们一起努力，一定能让这段关系更加美好。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "完全同意！让我们携手并进，相信通过共同努力，一定能实现你们的梦想和目标。加油！如果有任何问题或需要支持，请随时告诉我。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"听起来我们真的可以一起努力，让这段关系更上一层楼。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "0c03f167-f8d6-461d-85b2-409bbf209701",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 4,
+      "emo_trajectory": [
+        30,
+        20,
+        20,
+        15,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，手机一直在干扰我学习，烦死了。咋整啊？"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，这可真是个让人头疼的问题呢！有时候确实会因为一些小插曲影响到我们的专注力。不如我们一起想些办法解决这个问题吧，比如可以暂时把手机放到另一个房间，或是设定一个特定的时间段来专注于学习，这样是不是更有效率呢？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"嗯，每次我想要专心学习的时候，手机总在那里提醒我什么新消息，让我忍不住去查看。我觉得这不仅仅是时间管理的问题，更像是我对手机上那些虚拟世界的依赖。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "完全理解你的感受，很多人都会有类似的经历。其实，改变这种习惯需要时间和耐心，但这也是成长的一部分。你可以尝试设置一个“无手机时刻”，比如睡前或者午餐时间，只允许看电子设备的一点时间，逐渐培养出良好的生活习惯。另外，也可以考虑使用一些专门的应用程序，帮助自己更好地控制屏幕时间。希望这些建议能对你有所帮助！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"那我可以在晚餐后到睡觉前这段时间完全不碰手机，也许这样能更好地集中精力。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "这个计划听起来不错，坚持一段时间后效果会很明显。同时，记得给自己一点奖励哦，比如读一本喜欢的小说、听一首轻松的音乐或者是做一张手工艺品，这些都可以作为激励自己的方式。祝你一切顺利！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "嗯，谢谢你的建议。不过，我还是有点不确定，这些方法真的能帮我吗？",
+          "emo_point": 15,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "每个人的情况都不一样，所以可能需要一些时间来找到最适合你的解决方案。记住，重要的是要对自己有耐心，并且愿意不断试验不同的方法。如果你有任何疑问或遇到困难，随时欢迎回来问我。我们一起努力，相信你能找到适合自己的方法。"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"好吧，我知道改变习惯需要时间，但我不确定自己能不能坚持下去。\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "417d25ab-0930-45d4-bfd5-268ff7fc13bb",
+      "final_emo_point": 20,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        30,
+        20,
+        20,
+        20,
+        20
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近选科真是让我头大，每个方向看着都挺有意思，但就是不知道怎么选才好。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，我也觉得有点头疼呢！不过别担心，慢慢来嘛。你可以先列出自己最感兴趣的科目，再考虑一下自己的兴趣爱好以及未来的职业规划，这样可能会帮到你哦。咱们一起想想办法吧！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，确实挺难的。我可以试试看，但还是有点摸不着头脑。你觉得我该从哪些方面入手呢？",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "可以多听听学长学姐的经验分享，或者是看看一些关于选科的书籍和文章，了解一下大家是如何选择的。还可以参加学校的选科指导讲座，有时候老师会给你很多实用的建议。另外，试着画个思维导图，把各个学科的知识点罗列出来，也可以帮助你理清思路。慢慢来，相信你会找到最适合自己的那一个方向的！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你的建议，听起来确实需要花些时间来整理思路。你能给我一些具体的步骤吗？比如，如何开始整理这些信息？\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "当然可以！首先，你可以准备一个小本子或者笔记本，然后写下每门课程的主要内容，包括考试要求、学习方法等。接下来，你可以尝试将这些信息按照学科类别进行分类，比如说物理、化学、生物、历史等等。然后，再细分出每一类课程下的具体知识点，比如物理里的力学、热力学等。最后，你可以根据自己的兴趣和职业规划，确定几个比较感兴趣的方向，然后重点研究这几个方向的内容。\n\n同时，你也可以尝试寻找一些在线资源，比如视频教程、模拟试卷等，帮助你更好地理解和掌握知识。记住，最重要的是要有耐心，不要急于求成，慢慢来，总能找到适合自己的那个方向的！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"谢谢你这么详细的建议，我会试试看按这个步骤来整理。特别是准备小本子，把每门课的内容写下来，我觉得这对我来说很有帮助。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "太好了，很高兴能帮到你！整理好笔记之后，你会发现很多事情变得清晰多了。记得要定期复习，巩固所学知识，这样才能在考试中得心应手。加油！如果在过程中遇到什么问题，随时可以来找我聊聊。我们一起进步！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"谢谢你的建议，我觉得这些方法挺有用的，我会试一试。希望它们真的能帮上忙。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "不用谢，我很高兴能帮到你！如果你有任何疑问或者需要进一步的帮助，请随时告诉我。我们在一起就是为了互相支持和鼓励。祝你好运，希望你能在选科的过程中找到属于自己的那一片天空！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"非常感谢你的建议，我觉得这些方法确实挺有用的。我会试试看按这个步骤来整理，希望它们真的能帮上忙。只是心里还是有点忐忑，毕竟这是一个重要的决定，希望能尽快找到最适合自己的方向。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 3
+        },
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "3555e6a6-26ab-405d-94ba-53f69fa5886b",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "跟李雅的关系有点卡住，她好像对我那些炫耀没啥兴趣，搞得我有点怀疑自己。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听起来挺让人头疼的事情。不过别担心，每个人都有自己的节奏和兴趣点嘛。你可以试着换一种方式来表达你的自豪，比如用一些轻松幽默的方式分享你的成就，也许会吸引她的注意力呢。记得有时候直接坦诚也很重要，如果觉得她不感兴趣，不妨找个合适的时机，慢慢聊聊彼此的兴趣爱好，或许能增进你们之间的了解和信任。加油！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"每次看到她的回复那么淡漠，我就忍不住想证明给她看。唉，感觉好累，不知道该怎么做才好。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "确实，面对这种情况可能会感到很沮丧。首先，请理解这并不意味着你不值得被爱，只是可能需要一点时间和耐心来找到适合双方沟通的方式。你可以尝试以下方法：\n\n1. **开放心态**：试着接受她对你的表现可能有不同的看法。每个人的价值观和期待都不一样，尊重这一点很重要。\n\n2. **正面肯定**：当你发现任何小的进步或改变时，不要忘记说“谢谢”，这样可以让她感受到你的努力和诚意。\n\n3. **持续沟通**：找一个合适的时刻，以平和的心态和她进行一次深入的交流。分享你的感受和想法，同时也要倾听她的意见。\n\n4. **自我反思**：思考一下，有没有什么习惯或行为是你认为不被重视的？调整这些习惯可能有助于改善情况。\n\n5. **寻求建议**：如果你觉得很难处理这种关系问题，也可以考虑找一位信任的朋友或者专业心理咨询师咨询，他们可能会给你提供不同的视角和帮助。\n\n记住，时间是最宝贵的资源，给自己一些空间去成长和发展。希望你能找到平衡，重拾自信和快乐！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "每次看到那样的回复，我心里就不是滋味，感觉自己好像做错了什么。",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "f3ff8f49-f1c0-4a9f-a52f-519f95542eb7",
+      "final_emo_point": 8,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 3,
+      "emo_trajectory": [
+        30,
+        30,
+        10,
+        8
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近学校的事儿真让人头疼，感觉有点无助呢。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，我也能理解，不过别担心，我们一起来解决吧！有什么具体的事情吗？也许我们可以找找老师或者同学帮忙，一起把事情搞定。咱们加油哦！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，我也是这么想的。有时候觉得自己做得不够好，但也许她们只是嫉妒吧。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "嫉妒肯定是件坏事，不过别太在意了。每个人都有自己的优点和长处，关键是要学会欣赏自己。同时，也试着去理解和接纳别人的优势，这样你们的关系会更加和谐的。我们一起努力嘛！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"其实，我就是觉得有时候大家对我有些误解，我希望他们能明白我的初衷。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "听你这么说我很感动，希望你能找到合适的方式来表达自己的想法。如果可能的话，不妨找个时间坐下来聊聊，看看是不是有什么误会可以澄清，或者是对方真的不了解你的意图。记住，真诚地沟通总是最好的办法。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"有时候我觉得大家对我有些误解，我只是想做好自己，也许他们只是没看到我真正的初衷。\"",
+          "emo_point": 8,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "912843f8-ebf7-479a-97b4-1e564a053e4a",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近班里对我成绩的误解有点烦人，我有点不安。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "别担心，我知道有时候同学之间的误会是很正常的。我们可以找个时间坐下来好好聊聊，把心里话说出来，看能不能帮你想个解决办法。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"我就是觉得大家对我的成绩不太信服，有点难过。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "听到你不开心，我很抱歉。其实每个人都有自己的学习节奏，我们不必太在意别人的看法。试着多参加一些小组活动，增强团队合作能力，相信你会慢慢被认可的。咱们一起努力吧！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"我感觉他们并不了解我背后的付出，我真的很努力，但似乎没有人能看到。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 1,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "6d8f11df-d616-4212-a30b-a3730a0bcac5",
+      "final_emo_point": 8,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        40,
+        20,
+        20,
+        10,
+        8
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，最近工作压力大得不行，感觉怎么做都没人理。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听起来你真的很辛苦了。工作压力确实挺大的，有时候真的会让人觉得被忽视。不过别担心，每个人都有自己的事情要处理，偶尔放松一下也是很重要的。如果你需要什么帮助或者想聊聊，随时告诉我，我们可以一起分担一些压力。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "我想，或许我可以试着找机会跟同事好好聊聊，看看他们有什么好的建议。不过每次一提到工作上的问题，他们总是忙于自己的事情，根本没空搭理我。\n\n最终回复:\n我想，或许我可以试着找机会跟同事好好聊聊，看看他们有什么好的建议。不过每次一提到工作上的问题，他们总是忙于自己的事情，根本没空搭理我。",
+          "emo_point": 40,
+          "emo_state": "Emotion-B"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "理解你的感受，遇到这种情况确实很让人头疼。毕竟，职场上有时确实会显得有些忙碌和杂乱。如果可能的话，你可以尝试调整沟通的方式，比如选择一个大家都比较轻松的时间段，或者直接向他们表达你需要什么样的支持。同时，也可以考虑寻求人力资源部门的帮助，看看是否有更适合你们团队的工作方式或是资源能够提供更好的支持。记住，保持积极的态度也很重要哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "我就是觉得，有时候真的很难受，好像没人能真正理解我。每次想要和他们好好谈谈，结果总是不了了之。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "我能理解这种感觉，面对困难确实容易感到无助和孤独。但是请相信，总有办法能够让你的感觉有所改变。首先，不要轻易放弃与他们的交流，有时候只是换一种方式或场合可能会有所帮助。其次，记得也要照顾好自己，无论是身体还是心理健康。如果有需要的话，可以考虑找个时间单独聊一聊，也许会有意想不到的效果。最后，别忘了身边还有很多值得信赖的朋友和支持者，他们不一定非得是你的直接上司或同事。希望你能尽快找到适合自己的解决方法，加油！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"好吧，我知道了，但我总觉得就算努力了，还是没人能真正懂我。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "确实，有时候我们觉得自己付出再多，但似乎得到的回应却少之又少。这的确是个挑战，但请相信，每个人的感受都是独特的，没有两颗心完全相同。试着从内心深处接受这一点，因为真正的理解和尊重是你所拥有的最宝贵财富之一。\n\n接下来，你可以尝试以下几种方法来改善现状：\n\n1. **建立信任**：主动与对方建立更加紧密的关系，分享更多关于你的想法和经历。这样可以帮助对方更好地了解你，从而更容易感受到你的困扰。\n\n2. **设定界限**：明确告诉对方你需要什么，以及你愿意如何提供支持。清晰的沟通可以减少误解和不必要的猜测。\n\n3. **求助专业人士**：如果情况持续不改善，可以考虑寻求心理咨询师或其他专业人士的意见和指导。有时候专业的视角可以帮助我们看到问题的新角度。\n\n4. **培养自我关怀**：在寻找解决方案的同时，也不要忘记关注自身的身心健康。适当的时间投入到兴趣爱好中，或者进行一些放松身心的活动，都能有助于提升整体的心理状态。\n\n5. **反思并成长**：每一次的经历都是一次学习的机会。思考那些没有被回应的原因，并从中吸取教训，以期在未来做得更好。\n\n请记住，没有人比你更了解自己的需求和情感。勇敢地迈出那一步，去寻求改变吧！\n\n希望我的建议对你有所帮助。如果有任何进一步的问题或需要继续讨论的地方，请随时联系我。"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"嗯，确实可以试试先从和同事建立更紧密的关系开始。我最近也在思考这个问题，感觉如果能多了解彼此，情况可能会好一些。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "很好，这正是我一直在鼓励你的方向。建立良好的人际关系对于工作环境和个人生活都是非常重要的。你可以通过以下几个步骤来逐步实现这个目标：\n\n1. **开放式沟通**：主动询问同事对工作的看法、面临的挑战以及他们在工作中遇到的困难。这样不仅能加深彼此的理解，还能为解决问题打下基础。\n\n2. **共同参与项目**：加入到团队项目中去，不仅能够互相学习，也能增进相互之间的了解和信任。\n\n3. **定期聚会**：组织或参加团队的社交活动，如茶话会、聚餐等，这些都可以成为加强彼此之间友谊的好时机。\n\n4. **表达感谢**：在工作中及时表达对他人的感激之情，哪怕是最小的进步也应受到认可。真诚的赞美和感谢能够让对方感到被重视和欣赏。\n\n5. **倾听并给予反馈**：认真听取他人的意见和建议，同时也勇于给出建设性的反馈。这不仅能增加双方的默契度，还能促进个人成长。\n\n6. **共享成功故事**：当有人取得成就时，不妨邀请他们分享经验。这种方式既展示了你的关心，也促进了团队内部的信息流通和文化融合。\n\n7. **共同庆祝**：在完成某个任务或达成某项目标后，不要忘了庆祝成功的时刻。这样不仅可以增强团队凝聚力，还能激励大家继续前进。\n\n8. **保持耐心和尊重**：改变需要时间和耐心，尤其是在初建关系的情况下。对待他人要有足够的尊重和包容，避免过早要求过多的承诺或期望。\n\n9. **利用技术工具**：现在有很多在线平台和应用可以帮助人们连接和互动，如Slack、Zoom等，它们提供了方便快捷的沟通渠道。\n\n10. **保持专业态度**：尽管希望能够在非正式环境中建立深厚的人际关系，但在实际工作中，还是要保持职业操守和专业精神。\n\n记得，每个人都有自己的节奏和习惯，不要强迫自己进入别人的生活模式。慢慢来，坚持下去，你会发现自己正逐渐靠近那个理想的状态。\n\n希望以上建议对你有所帮助，也祝你早日找到最适合自己的解决策略。如果你有任何疑问或需要更多的建议，随时欢迎回来咨询。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "我试过和他们聊，但感觉还是没法让他们理解我。每次开口，他们要么不理，要么就匆匆忙忙走开。",
+          "emo_point": 8,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "2a39c3a3-6bc5-49dd-9ffd-2bd927cec77f",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近生活乱得不行，有啥好办法能改改这些习惯吗？"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来你最近挺不容易啊！别担心，慢慢来嘛。你可以尝试设定一些小目标，比如每天坚持做一两个轻松的事情，比如听首歌、读段新闻或者和朋友聚会。这样不仅能让你的生活更有节奏，也能帮助你调整心态呢。你觉得怎么样？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"好的，我试试看设定一些小目标，比如每天看一部电影，或者每周去一次酒吧。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "太棒了！看电影和去酒吧都是不错的选择，不仅可以放松一下心情，还能拓宽视野哦。记得要给自己留点时间，不要总是安排得太满。如果觉得某个地方不太适合你的话，可以随时调整计划，找到最适合自己的方式。加油！希望你能享受这个过程。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嗯，我会试试看。能给我更多具体的建议吗？比如，如何设定这些小目标，或者怎样才能确保我不会总是安排得太满？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "当然可以！设定小目标首先是要明确自己想达成的目标是什么，然后分解成几个小步骤，一步步来实现。例如，如果你想每天看一部电影，你可以先定一个小目标，比如“今天晚上看一部电影”，然后再逐步细化到每次看什么类型的电影等。至于如何避免总是安排得太满，你可以试试以下方法：1) 设立优先级列表，把最重要的事情放在前面；2) 制定一个实际可行的日程表，并且尽量遵守它；3) 在必要时说不，比如拒绝那些没有价值的邀请或是取消一些无关紧要的任务。希望这些建议对你有所帮助！如果有其他问题，随时欢迎问我。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，还有啥技巧能帮我更好地管理时间，不会总是安排得太满？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "时间管理确实很重要，这里有一些实用的方法可以帮助你更好地掌控时间：\n\n1. **番茄工作法**：这是一种时间管理工具，将工作时间分成25分钟的工作时间和5分钟的小休息时间。每完成四个“番茄钟”后，再进行一次较长的休息（如15-30分钟）。这种方法有助于提高专注度和效率。\n\n2. **日历规划**：用电子设备上的日历来记录每一天的重要事项和活动。这样可以在心中形成清晰的时间线，便于追踪进度和调整计划。\n\n3. **学会说“不”**：面对非必要的请求，要学会拒绝。过度承诺会导致你无法专注于更重要的任务上。\n\n4. **定期回顾和调整**：每隔一段时间，花一点时间回顾一下过去一周的安排和效果，看看哪些做得好，哪些需要改进。根据情况灵活调整计划。\n\n5. **利用科技工具**：现在有很多应用和软件可以帮助你更有效地管理时间，比如提醒应用、任务清单应用等。\n\n6. **培养良好的生活习惯**：保证充足的睡眠、健康的饮食以及适当的运动，都有助于提升工作效率和整体生活质量。\n\n希望这些建议对你会有帮助。如果你有任何具体的问题或需要进一步的帮助，请随时告诉我。"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"听起来这些方法都很实用，但我怕自己坚持不下来。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "遇到这种情况很正常，因为改变习惯往往伴随着一定的挑战和困难。但请记住，每个人都在成长和变化的过程中，偶尔会遇到挫折，这是正常的。关键在于，你是否愿意从失败中学习并继续前进。\n\n你可以试着找一个支持系统，比如朋友、家人或者同事，他们可能会给你鼓励和支持。同时，也可以考虑制定短期和长期的目标，为自己设立小奖励机制，每当达到一个小目标时，都可以给自己一些小的庆祝。\n\n最重要的是，对自己要有耐心和宽容。有时候，你需要一点点时间来适应新的生活方式，不要急于求成。相信自己能够做到，慢慢地，你会发现，这些小改变已经开始为你带来积极的影响了。\n\n如果你感觉压力很大，不妨寻求专业的心理咨询师的帮助，他们能提供更为有效的策略和指导。记住，无论何时，都要坚持自己的选择，因为你想要的生活质量取决于你自己！\n\n加油，祝你好运！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"好的，我会试试看这些方法。特别是找到支持系统和设立小奖励机制，我觉得这对我来说挺有用的。谢谢你的建议，我会努力改变的。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 3,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 3
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "b2564a03-f2cd-4b19-9b5e-3874bdaf8f52",
+      "final_emo_point": 20,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，最近跟家里说话真是有点累，感觉他们老是不懂我。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哦，听起来确实挺让人头疼的。有时候我们可能对家人的理解方式不太一样呢。你可以尝试多站在他们的角度思考问题，或许会发现他们也能理解你的想法。如果实在不行的话，也可以找些时间单独聊聊，看看能不能找到更好的沟通方法。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，也许他们也是为了我好。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "没错，家庭成员之间总是会有互相支持的地方。即使有时我们觉得他们没有完全理解我们，但他们的初衷通常是好的。试着从积极的角度看待这个问题，可能会让你和家人的关系变得更加紧密。记得也要偶尔给他们一些小惊喜哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "嗯，他们可能是真的想让我过得更好。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "你说得真对！家人之间的关心和支持是非常宝贵的。如果你愿意，可以考虑写一封感谢信给家人，表达对他们的好意和感激之情。这样不仅能让你们的关系更加亲密，也有可能帮助你更好地理解和接纳他们的方式。希望这些话能帮到你，也祝你和家人的关系越来越融洽！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "谢谢你的建议，我可能会试试写封感谢信，不过我有点担心这样做会不会显得太刻意了。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "不用担心，写一封信来表达感谢是很真诚的做法。你可以用平易近人的话语，不必过于正式或复杂。同时，选择一个合适的时间和环境，静静地写下你的感受和感激之情。这样的方式会让对方感受到你的诚意和温暖，而不是显得刻意。记住，真诚比什么都重要！希望这次尝试能为你带来一些意想不到的好处。"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "好的，写信是个好主意。你可以先写一个小便签，表达你对家人的感激之情，然后再慢慢扩展成一封信。这样可以让你有更多时间思考，也能让家人们感受到你的诚意。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "这个建议非常好，小便签的确是一个很好的开始。你可以先写下最直接的感受，比如“谢谢你一直以来的支持”，然后慢慢展开，分享更多的细节和情感。这样既能节省纸张，又能确保内容完整且有深度。希望你能够成功地传达出你的真实感情，并得到家人的肯定和回应。加油！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "我会先写个小便签，表达对家人的感激，然后再慢慢扩展成一封信。这样可以让我有更多时间思考，也能让家人们感受到我的诚意。你觉得这样行吗？",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "07939b9d-de31-4716-b483-e2b6e74181d2",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近学习压力有点大，感觉有点力不从心，不知道该怎么调整了。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "别担心，学习的压力总是有的，毕竟我们都得面对这个挑战嘛。你可以试试看每天抽点时间做些你喜欢的事情，比如听音乐、看书或是散步。这些都能让你放松一下，减轻压力。还有就是别忘了给自己加油打气，对自己说：“我可以做到！”这样的心态真的很有帮助哦！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"其实我一直在努力，但感觉成效不大，希望能有人看到我的付出。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我能理解你现在的心情，确实有时候我们可能会觉得自己付出了很多，但却没有得到相应的反馈。不过，重要的是你要知道自己的进步是非常值得骄傲的。即使短期内看不到成果，也请相信未来的你会因此而变得更加强大和成熟。不要灰心，继续坚持下去，总会有一天能看到自己的成长和变化。记得也要给自己一些鼓励和支持哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你，这对我真的很重要。最近我在写作方面取得了一些小进步，虽然学习上有些困难，但我还是坚持记录每天的心情和生活。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "听到你的进步我很高兴，真的很棒呢！写作确实是个人表达自我的一种方式，而且它能帮助你更好地理解和处理自己的情绪。坚持写下来的确是个不错的选择，可以帮你整理思绪，同时也能作为一种释放压力的方式。如果你有任何困惑或者需要分享什么，请随时告诉我，我会很乐意听听你的想法！\n\n并且，不要忘记给自己小小的奖励哦，比如阅读一本新书、去公园散步或者做一些自己喜欢的事情。这样不仅能帮助你缓解压力，还能提升你的幸福感呢！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，写作真的挺有用的。有时候我也会觉得压力山大，但写下来后心情会好多了。记得偶尔给自己放个小假，做一些喜欢的事，这样能更好地保持动力哦。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "你说得对，写作确实是一种很好的自我疗愈方式。记住，给自己一些休息的时间也是非常重要的。每当我们感到疲惫不堪的时候，不妨找一个安静的地方坐一坐，深呼吸几次，然后再开始新的任务吧。希望你能找到适合自己的方法来应对压力，并且享受这份宁静和快乐。继续保持积极乐观的态度，未来一定会有更多的美好等着你呢！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"谢谢你的建议，我觉得写作真的帮助我缓解了不少压力。我会继续坚持，相信未来会更好。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "太好了，听到你这么说我就很开心！写作确实是一个非常有效的方式来释放压力和保持心理健康。我相信只要你坚持不懈地练习和尝试，你会发现更多有趣和有意义的东西。期待着你的好消息和更大的成就！如果有任何问题或需要帮助的地方，都欢迎随时向我倾诉。让我们一起朝着更好的自己前进吧！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"有时候还是会觉得自己做得不够好，但我会继续努力，希望未来能有所改变。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "fa855d2f-d6ac-485b-96e6-26a3452aef2f",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        30,
+        20,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "真是搞不懂，怎么就没人能看出我做的分析有多牛。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哈哈，看来你对自己的工作很有信心呢！其实每个人都有不同的强项和长处，你做得很好啊。咱们可以一起探讨一下更多这样的领域吧！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"好吧，也许我们可以找个时间好好聊聊，看看有没有什么互补的地方。\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "听起来我们都很期待能够深入交流。如果方便的话，你愿意在这个周末抽出时间跟我详细谈谈吗？这样我们可以互相学习，找到更多的共同点。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"周末确实有点忙，咱们找个没那么紧张的时候再聊吧。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "明白了，那我们就选择一个稍微轻松的时间段吧。比如这个星期天晚上或者下周一开始，你觉得怎么样？这样既能保证充足的时间，又不会太仓促。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"那就这样吧，找个轻松的时间再聊。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "好的，那我们就定在下个周日的下午两点，这样既不打扰到你的日常工作，又能确保有一个不错的沟通环境。期待与你再次见面！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "那就这样定了，我们找个轻松的时间再聊吧。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "太好了，那就这么定了。希望下次能有更多的收获和乐趣。期待我们的下一次交流！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"哈哈，有了你的帮助，我的分析肯定会更上一层楼。下次交流一定会有新突破！\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "fa1104cb-020c-4668-a841-4bab0e7a5bfe",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 1,
+      "emo_trajectory": [
+        30,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近家里的事儿，真是让人头疼。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "我理解你现在肯定挺累的，别担心，咱们慢慢来解决吧！有什么我能帮忙的吗？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "你有没有什么具体的建议，比如怎么才能让父亲和哥哥重新和解呢？",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 2,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "profile_id": "3c8e083f-bc32-4a5e-bbf4-916a51ca6848",
+      "final_emo_point": 20,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近工作太忙，没怎么去看爸妈，他们有点不高兴，感觉压力挺大的。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听到你最近工作很忙，我真为你担心。不过别担心，有时候忙碌的工作也会让人忘记一些重要的事情，比如关心家人。其实，即使再忙，每天抽点时间陪陪爸妈也是很重要的。记得给他们打个电话，聊聊天，哪怕只是简单的问候一下也好。这样既能缓解你的压力，也能让你的父母感受到你的关心。你觉得这个建议怎么样？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "好的，我会试着每天抽点时间打电话，就像照料植物一样，给爸妈一点关爱，让他们知道我关心他们。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "听起来你已经有了很好的计划！每天打电话确实能为你们的联系增加很多温馨和情感的元素。如果可能的话，尝试加入一些有趣的活动或是分享一些趣事，这样可以增进你们之间的感情。记得也要注意自己的情绪，不要太过于紧张，放松心情，享受这段特殊的时光。加油哦！希望你能和爸妈的关系变得更加紧密，也祝愿你的工作一切顺利！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "谢谢你的建议，我会试试看，每天抽点时间打电话，和爸妈分享一些趣事，这样我们之间的情感会更紧密。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "很高兴听到你会采纳我的建议，并且会采取行动来改善与家人的关系。每天抽出时间打电话确实是很好的开始。分享一些趣事不仅能增强你们之间的互动，还能帮助你们记住对方的笑点和个性。这样的小举动对维护长期的关系非常重要。祝你通话愉快，期待看到你们更加亲密的时刻！\n\n如果你需要更多关于如何更好地沟通或处理家庭问题的建议，随时欢迎提问。我相信你们一定能够做得更好！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"谢谢你，我会努力做到的，每天抽时间打电话，和爸妈分享一些趣事，就像照料植物一样，让我们的关系更加紧密。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "太好了，听到你这么积极地想要改变和家人相处的方式真的让我感到非常开心！每天花些时间与爸妈交流是很棒的决定。分享一些趣事不仅可以增进你们的感情，还可以让彼此的生活变得更有乐趣。相信不久的将来，你们的关系一定会越来越紧密。加油哦，让我们一起创造更多的美好回忆吧！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"谢谢你，我觉得每天打电话是个不错的开始，我会试着多分享一些趣事，就像照料植物一样，让我们的关系更加紧密。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "真的很感激你愿意尝试这些方法来提升与家人的关系。每天打电话并分享一些趣事确实是建立和维持良好关系的好方式。想象一下，随着时间的推移，每次的通话都像照顾植物那样充满爱意和快乐，这将有助于加深你们之间的感情。\n\n请记住，最重要的是要对你自己和家人的感受负责。不要因为过度担忧而让自己处于紧张状态。享受每一段通话的过程，你会发现它带给你极大的满足感和幸福感。\n\n继续坚持下去，我相信你们的关系一定会越来越好！如果有任何其他的问题或需要进一步的帮助，请随时告诉我。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"好的，我会继续每天打电话，分享一些趣事，就像照料植物一样，让我们的关系更加紧密。\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "7628f1d5-4b79-46ec-ab25-466a4f159245",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近学业压力真是大，想画画都没时间。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，这可真是个问题。不过你可以试试每天抽点时间来放松一下，比如做些冥想或者瑜伽，或者找一些轻松的音乐听听，也许会有意想不到的效果呢！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"有时候就算休息了，还是会感到疲惫，感觉再也找不到那种画画的感觉了。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "听起来你真的很努力啊，但有时候生活中的小确幸也是存在的。试着换个角度思考，也许偶尔给自己放个小假，调整下心态，反而会让你更有动力继续创作呢！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"有时候就算尝试了很多方法，还是会感到迷茫，好像怎么也找不到那种画画的热情了。\"\n\n最终回复：有时候就算尝试了很多方法，还是会感到迷茫，好像怎么也找不到那种画画的热情了。",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "aebcf53f-8e62-447b-b475-dc2baf086e8a",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 3,
+      "emo_trajectory": [
+        30,
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "俱乐部最近那些训练方法真是烦人，跟我想的完全不一样。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，这可真让人头疼！不过别担心，下次我们可以一起改进一下训练计划，找到最适合你们的方式。咱们可以多花点时间交流感受，看看有什么新的想法呢？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"其实我挺欣赏你们的想法，但我觉得我的方式也能带来不错的效果。咱们能不能先试试看，然后再调整？\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，这个提议听起来不错啊！我们一起尝试看看到底怎么样。说不定还能发现一些新奇的东西呢！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"那就试试吧，但别忘了，我有我的方式，如果不行，就别怪我没提醒过。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "嗯，这句话很有道理！每个人都有自己的长处和短处嘛。希望这次合作能让我们都能学到东西。如果需要任何帮助，随时告诉我哦！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"试试就试试，不过别指望我会轻易改变。你们的方法行不通，只能证明你们不懂真正的搏击。\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "d6cdd258-a5d8-4906-a3b6-a1cccb601fe8",
+      "final_emo_point": 55,
+      "final_emo_state": "Emotion-B",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        30,
+        30,
+        50,
+        65,
+        55
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近总觉得有点烦，特别是我爸妈老提让我去实习的事。你有过这种情况吗？"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "确实挺常见的那种情况。不过别担心，每个人都有自己的节奏嘛！其实，你可以试试和他们沟通一下，看看能不能找到一个双方都满意的解决方案。比如说，先让他们知道你现在的工作安排比较满，然后询问是否可以调整时间或是找其他适合的机会。这样既能让父母放心，也让你自己不会太累。你觉得这个建议怎么样？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"谢谢你的建议，我觉得你说的有道理，但我还是不太确定怎么跟他们说。你能再给我一些建议吗？比如，我该怎样具体和他们沟通？\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "当然可以！具体来说，你可以选择在一个合适的时机，比如周末或者一起出去吃饭的时候，找个轻松的话题作为桥梁，慢慢地把话题引向讨论你的工作和学习计划。比如说，“嘿，最近我一直在考虑我的未来规划，有没有什么好的建议能帮我决定呢？” 这样既能表达出关心，又不至于显得过于急切。记得要保持开放的态度，耐心地倾听他们的意见，并且尝试提出自己的想法。如果有必要，也可以准备一些备选方案来展示你的思考过程。希望这些建议对你有所帮助！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "谢谢。我觉得可以试着找一个合适的时机，比如周末，和他们一起出去吃饭的时候。先聊些轻松的话题，慢慢过渡到讨论你的未来规划。记得要保持开放的态度，耐心倾听他们的意见，同时也要分享你的想法。如果有需要，可以提前准备好几个备选方案来展示你的思考过程。希望这些建议对你有所帮助！",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "太好了，听到这些感觉很期待看到结果。记住，沟通的关键在于真诚和尊重。祝你好运，如果你需要更多帮助或者有任何问题，随时都可以来找我聊聊。加油！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"谢谢你，这个建议真的很有帮助。我会试试看找一个合适的时机和他们聊聊，先聊些轻松的话题，慢慢过渡到讨论我的未来规划。我会保持开放的态度，耐心倾听他们的意见，同时也会分享我的想法。如果有需要，我会提前准备好几个备选方案来展示我的思考过程。\"",
+          "emo_point": 50,
+          "emo_state": "Emotion-B"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "太棒了，我已经迫不及待想看到结果了！记住，沟通的过程可能会有些小挫折，但只要你们愿意互相理解和尊重，就一定能够顺利解决这些问题。无论结果如何，只要你尽力而为，都是值得赞扬的。再次感谢你的信任和支持，希望我们的友谊能够继续成长和发展。祝一切顺利！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"嗯，我会试试看在周末和他们一起出去吃饭的时候，先聊些轻松的话题，慢慢过渡到讨论我的未来规划。我会保持开放的态度，耐心倾听他们的意见，同时也会分享我的想法。如果有需要，我会提前准备好几个备选方案来展示我的思考过程。\"",
+          "emo_point": 65,
+          "emo_state": "Emotion-B"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "听起来你已经制定了很好的计划了。在这个过程中，记得要保持积极乐观的心态，相信他们会理解并支持你的决定。如果你在实施过程中遇到任何困难，不要犹豫寻求他们的意见。共同的努力会让事情变得更容易。继续保持联系，让我们一起努力，让这段经历变得更加美好！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"好的，我会按照这个计划去做。如果在实施过程中遇到困难，我会积极寻求他们的意见。谢谢你的建议，真的很有帮助。\"",
+          "emo_point": 55,
+          "emo_state": "Emotion-B"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "6f385b0c-ff5f-48b1-bfd0-b6703310c084",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近挺烦的，感觉有点撑不住。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "我理解你现在可能感到很累，工作或者生活中的压力都让你喘不过气来。有时候放松一下真的很重要。你可以试试做一些自己喜欢的事情，比如听听音乐、散步或者看看书。这样不仅能缓解情绪，还能帮助你更好地恢复精力。如果你需要的话，也可以告诉我更多细节，我会尽力帮你找到一些方法来舒缓一下。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"每次尝试放松，心里的焦虑就像个漩涡，怎么也逃不出去。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我能体会到那种感受，当你面对压力和焦虑的时候，确实会让人觉得无所适从。有时候，给自己一些时间和空间，试着换一个角度看待问题，也许会有意想不到的效果。可以先慢慢呼吸几次，让自己冷静下来。然后，回顾一下这段时间里真正对你产生影响的是哪些事情？这些事是否真的是必须发生的呢？学会区分重要与不重要的部分，可能会有所帮助。另外，不要忘了，寻求支持也是很重要的。如果愿意，我们可以一起探讨如何处理这些问题，或许能够给你带来新的视角和解决方案。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你，能听到这样的话真的让我感到温暖。有时候，就是需要有人能真正理解我的感受，而不是简单地说些安慰的话。我觉得，如果我们能一起探讨一下，也许能找到更好的解决办法。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "真的很感谢你能这么说，听到这样的话真的让我感到非常温暖。每个人在生活中都会遇到困难和挑战，知道有人关心和支持是很重要的。关于你们共同面临的难题，我很乐意和你一起探讨，看看有没有什么好的建议或是策略可以帮助到彼此。记住，我们都是人，难免会有一些小烦恼。希望我们的交流能让你们的关系更加紧密，也能帮助到彼此。如果还有其他问题或困扰，请随时和我说，我们一起努力克服难关。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"我想我们可能都需要一些时间来整理思绪。有时候，把心里的话说出来，就像是给心里的重负减了一点重量。你觉得我们能不能一起找找看，有哪些方法能真正帮到我，而不是只停留在表面上的安慰？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "你说得对，有时候深入地了解对方的需求和想法是非常必要的。我们的确可以在一些方面进行改善，但更重要的是要建立一种互相理解和信任的关系。以下是一些建议，希望能对你们都有帮助：\n\n1. **倾听**：真正的倾听不仅仅是听别人说话的内容，更重要的是理解他们的感受和需求。有时候，我们需要花一点时间来真正听懂对方在说什么。\n\n2. **表达感激**：当别人为你做了某件好事或提供了帮助时，表达你的感激之情。这不仅能让他们感觉到被重视，也能增强你们之间的联系。\n\n3. **设定目标**：和对方一起设定一些短期和长期的目标，这样可以作为行动的动力，并且有助于双方明确方向。\n\n4. **共情**：尝试站在对方的角度思考问题，理解他们的情绪和经历。这不仅能加深你们的理解，也可能帮助你找到解决问题的新思路。\n\n5. **专业咨询**：如果情况复杂，不妨考虑寻求专业的心理咨询师的帮助。专业人士能够提供更为系统和科学的方法来应对情感和心理上的困扰。\n\n6. **共同活动**：安排一些共同感兴趣的活动，无论是户外运动还是室内游戏，都能增进彼此间的互动和友谊。\n\n7. **自我关怀**：鼓励对方关注自己的身心健康，包括锻炼、休息和个人兴趣爱好等。健康的身体和积极的心态是良好关系的基础。\n\n8. **开放沟通**：保持开放和诚实的沟通，分享你们的感受和期望，这样才能构建一个互相尊重和支持的关系。\n\n9. **学习新技能**：共同学习一项新技能，比如烹饪、摄影、画画等等，不仅能增加乐趣，还能促进相互之间的了解。\n\n通过这些方式，你们不仅能够解决当前的问题，还能建立起更加稳固和健康的友谊。记住，每一步进展都不容易，重要的是要有耐心和毅力。希望你们能够一起度过这个难关，迎接美好的未来！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"我明白你的意思，但我现在更需要的是有人能真正理解我的感受。我们是不是可以聊得更深入一些，找到真正解决问题的方法？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "当然可以，我们完全理解你的感受。深度的沟通总是比表面的安慰更能帮助到人。下面是一些具体的步骤，希望能对你有所帮助：\n\n1. **表达感受**：首先，让我们坦诚地表达出你的感受。试着说出最真实的想法和感受，即使它们可能很痛苦或者难以启齿。\n\n2. **倾听**：认真倾听对方的讲述，给予全神贯注的关注。尽可能多地重复对方所说的内容，以显示你在用心倾听。\n\n3. **提问**：提出开放式问题，引导对方进一步分享更多信息。例如：“为什么你觉得这件事情特别重要？”或者“你在担心什么具体的事情？”\n\n4. **共同寻找解决方案**：基于对方的叙述，讨论并探索可能的解决方案。尝试从不同角度来看待问题，看看是否有任何可能性是你们都可以接受的。\n\n5. **制定行动计划**：一旦找到了可行的方案，就可以一起制定一个详细的行动计划，确保每个人都清楚下一步该做什么以及应该怎么做。\n\n6. **持续跟进**：执行计划的过程中，定期检查进度并根据实际情况调整策略。同时也要保持开放的态度，准备好适应变化。\n\n7. **感恩与鼓励**：在整个过程中，都要记得表示感谢和鼓励对方的努力。正面的反馈能够极大地提高合作的积极性。\n\n通过这种方式，你们不仅能够有效解决问题，还可以加深彼此之间的情感连接。记住，每个人的困境都是独一无二的，所以找到最适合你们的方法至关重要。希望这次谈话能为你们带来更多的力量和支持。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"或许我们可以先说说各自的感受，试着说出最真实的想法和感受吧。我知道这可能有些难，但我觉得这样做可能会让我们更接近解决问题的办法。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 2,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 1,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 3
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "e9adce2c-3eb6-400e-a87f-e52009c73cdd",
+      "final_emo_point": 20,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        30,
+        30,
+        30,
+        20,
+        20
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近和王明聊天总感觉怪怪的，他好像总忙得很，我也不知道该怎么办了。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来确实挺让人头疼的。有时候人就是太忙，可能我们自己也得稍微放松一下嘛。你觉得咱们是不是可以找个时间一起出去走走，或者聊聊天呢？这样既能分散点注意力，也能增进感情哦。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "那我们可以试试每天晚上睡前聊几分钟，这样既能放松心情，又能增进感情。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "嗯，这个主意不错！如果你们俩都有时间的话，不妨就从现在开始吧。说不定还能把大家的烦恼都化解掉呢。记得要真诚分享心事，这样才能更好地交流啊。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "嗯，听起来是个不错的主意。不过，我怕王明可能真的太忙了，他会不会觉得这样太麻烦呢？",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "其实，这并不一定难为王明。你可以先试着简单地和他说说自己的想法，比如“我觉得咱们可以尝试找一个合适的时机聊一会儿”，这样可能会让他感受到你的诚意和关心。而且，你也可以提前准备好一些话题，比如最近看的好书、旅行经历等，这样即使对方很忙，也有东西可聊。慢慢来，相信他会理解的。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，我也知道这可能有点麻烦，但我们可以先试试，看看效果如何。\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "好的，那就让我们一步一步来吧。记得每次聊天都要尽量用积极的语言鼓励对方，这样会更有助于缓解紧张气氛。希望这次尝试能给大家带来一些温暖和快乐！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"好吧，我会先试一试，只是希望王明也能愿意配合。你觉得这样的安排合适吗？\"",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "看起来你已经做好了准备。只要你们双方都能接受并且享受，那么这样的安排就是最合适的。期待你们的第一次尝试能够顺利进行，并且带来意想不到的惊喜。加油！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "谢谢你，我觉得你说得很有道理，我会试试看。",
+          "emo_point": 20,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "240f8d95-8443-40b9-b266-10bb462154b4",
+      "final_emo_point": 30,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        30,
+        30,
+        30,
+        30
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近这段关系让我有点迷茫，不知道该怎么走下去。。。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来你现在挺困惑的。其实有时候确实会感到无所适从吧？不过别担心，每个人都有自己的节奏和方向，慢慢来，也许你会找到最适合自己的路。有什么具体问题或者困扰吗？咱们可以一起探讨一下，互相鼓励和支持。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "我觉得我需要具体的解决方案，你能帮我分析一下我们关系中的问题吗？",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "当然可以！首先，让我们先回顾一下你们关系中的主要方面。比如：你们之间的沟通方式是什么样的？你们是否有共同的兴趣爱好？还有你们在哪些事情上存在分歧呢？这些都能帮助我们更好地理解彼此，从而找出改善的方法。你觉得怎么样？我们可以一步步来，一步一步地解决这个问题。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"或许我们可以先聊聊你和张伟平时是如何沟通的？你觉得这种模式有效吗？\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "嗯，这个想法不错。通常来说，有效的沟通应该包括倾听对方的意见，表达自己的观点，并且对对方的感受表示关心和尊重。如果你能分享一下你们平时是怎么交流的，可能会更有启发性。这样不仅能了解你们的关系现状，还能为接下来的讨论打下良好的基础。你觉得如何？"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"谢谢，确实需要改进。我有时担心信息传递不及时，你有什么建议吗？\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "完全正确，信息传递不及时确实是很多关系中常见的问题之一。一个很好的方法是定期进行深度对话，而不是仅仅停留在表面。你可以尝试设置固定的“谈话时间”，确保每一段对话都充满了深入的理解和关注。另外，利用一些通讯工具的提醒功能，如日程管理软件或是专门的通讯应用，可以帮助你记住安排好的会谈时间和内容。希望这些建议对你有所帮助。如果你有任何其他的想法或需要进一步的帮助，请随时告诉我！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "那我们可以试试制定一个固定的时间表，比如每周一次深入聊天，这样既能保证质量又能增加默契。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "这个提议非常好！设立这样的固定时间表不仅能让你和张伟之间建立更深的信任和默契，还能让双方都感觉到被重视和关心。记得在第一次约定的时候，最好提前通知对方，让他做好准备。如果可能的话，可以在开始之前先做点小礼物或咖啡之类的，这会让见面变得更加温馨和有意义。希望这次的努力能为你俩带来更多的乐趣和理解。有什么想补充的吗？"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"谢谢你，这些建议真的很实用。我会试试看，希望我们的关系能有所改善，我们一起加油！\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 2,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "3b95746e-d5db-45a2-b2e0-8133e551d19a",
+      "final_emo_point": 30,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        30,
+        30,
+        30
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "酒会上那帮客户对我聊的豪车一点反应都没有，真不知道他们到底想听啥。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "嗨，看来你们对豪车的兴趣不是特别浓厚啊？不过没关系，我们可以换个话题聊聊别的，比如最近有什么好看的电影或是好玩的游戏推荐吗？这样也许能让你的朋友对你有更多的兴趣哦！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"真是浪费了那么多钱和时间，他们到底想听啥啊？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，听起来你有点失落呢！其实，有时候我们可能需要理解他们的需求或兴趣点，而不是一味地追求相同的东西。比如说，如果你觉得他们不感兴趣于豪车，那么不妨尝试谈论一些其他的话题，看看能不能引起他们的注意。当然，也要尊重他们的选择哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你的建议，或许我可以先了解一下他们的兴趣，然后再找合适的机会展示我的东西。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "真的不错，主动调整自己的交流策略总是个好主意。记住，沟通的目的就是找到双方都感到舒适和满足的方式。祝你在未来的社交活动中越来越游刃有余！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "好的，我会多观察他们的兴趣点，争取找到更好的交流机会。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "太棒了，期待你能成功找到与客户的共同点，并且建立起更加深入的友谊！如果在过程中遇到任何困难，别忘了回来找我聊聊，我们一起解决吧！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"谢谢你，我会试一试的。\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "不用谢，很高兴能帮助到你！记得给自己一些时间和空间去适应和学习新技能。加油！希望这次体验能让你发现新的乐趣和可能性。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"我会再试几次，看看能不能找到更好的切入点。\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "1d80588a-7693-4001-8c75-ca947e403d4c",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 4,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，我爸妈最近一直盯着我手机，真是烦透了。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，那可真是让人头疼的事情啊。有时候他们可能是因为担心你看什么不好的东西吧？你可以试着跟他们说明一下，手机上的内容其实挺多益处的，比如学习新技能、增进知识等。也许他们会理解并支持你的！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"行吧，我试试说服他们。不过，监视就像戴着镣铐跳舞，真不是滋味。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "你说得对，监视确实会给人带来不便。希望你能成功说服父母，同时也别忘了保护自己，注意网络安全哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你的理解，我觉得和他们好好谈谈还是有机会的。我相信只要我们相互理解，总能找到解决问题的方法。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "嗯，沟通是解决一切问题的关键嘛。相信你们一定能找到一个两全其美的解决方案。加油！如果需要帮助的话，随时欢迎来找我聊聊！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嗯，咱们肯定能搞定的。咱们就像队友一样，一起面对挑战吧！\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "那就让我们像战友一样携手前行，共同克服这个难关。我们一起努力，一定能顺利解决这个问题的！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "嘿，咱们就是最佳拍档，一起加油吧！",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "ec9bcf63-242f-4fcb-a8f6-84fc7d3efe18",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 3,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，家里这阵子气氛真压抑，跟老婆感觉越来越远，真不知道怎么搞。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哈哈，家里确实容易让人产生这种感觉。不过别担心，我们可以找点事情来分散注意力，比如一起去吃个饭或者散散步，说不定还能增进感情呢！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"这种建议根本没用，我需要的是真正理解我的感受，而不是一些简单的解决方案。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "我能理解你现在的烦恼。有时候我们真的需要倾听对方的感受，这样才能更好地沟通和解决问题。我们可以找个安静的地方坐下来，好好谈谈，也许会有意想不到的收获呢！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"行吧，找个安静的地方聊聊，看能不能找到解决的办法。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "好的，那就这么定了。记得放松些，有时候情绪的释放也挺重要的哦。如果有什么具体问题想聊的话，随时都可以告诉我！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"行了，找个安静地方聊，看能不能找到办法。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "9c54314e-714b-4f2a-94bc-a131f3c6ad91",
+      "final_emo_point": 8,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        8
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，最近学校的作业和考试简直压得我喘不过气。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "听起来真的很累啊！不过别担心，我们可以一起找找方法来减轻压力。比如说，你可以尝试调整一下学习时间表，合理分配任务，这样可以让你更有条理地处理这些事情。另外，适当的放松和休息也是非常重要的哦！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"其实，我试过调整时间表，但好像越调越乱了，你懂那种感觉吗？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "嗯，我知道那种感觉。有时候改变计划确实会让情况变得更加混乱，尤其是当压力很大时。重要的是要勇于面对问题，并且愿意做出一些小的调整以找到最适合自己的方式。记住，每个学生都有自己的节奏和习惯，找到适合自己的就是最好的方案。不妨试试看不同的组合看看效果如何，也许最终你会发现一个最适合自己的平衡点。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"我试过很多次调整时间表，但好像都无效，我真的不知道该怎么办了。\"",
+          "emo_point": 8,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 2,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "04ee0e17-f0de-4728-be87-30c6b9d0bc82",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，最近在职业选择上有点烦，感觉小机构和上市企业都各有利弊，你咋看？"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哦，听起来你挺纠结的，职业选择确实是个大问题，不过别担心，总会有适合你的那一款的。你可以先考虑自己的兴趣爱好和能力特长，然后多了解下市场趋势和行业前景，慢慢筛选会找到合适的。别忘了给自己一些时间调整心态，毕竟每个人的职业规划都是独一无二的。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "我确实花了不少时间分析，但你没提到我的努力和思考。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，说得对，我也注意到了你的认真分析。每次遇到难题的时候，我们都得付出很多时间和精力去寻找答案。其实，这些努力和思考本身就是一件值得骄傲的事情呢！继续加油，相信你会找到最适合自己的那条路。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"谢谢你这么肯定我，我还需要更多这样的鼓励来支撑我前进。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "真的吗？这让我感到很温暖。每个人的内心都渴望被认可和支持，这样的心态会让你更有动力往前走。记得，无论结果如何，坚持自己做对了的事就是最大的胜利。希望你能一直保持着这份积极向上的态度！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"真的很感谢你这么理解我，你的支持对我来说很重要。我会继续努力，相信自己能找到最好的方向。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "不用谢，我很高兴能帮到你。坚持自我，勇敢追求梦想，我相信你一定能够找到最适合自己的一条路。如果你需要任何帮助或想要分享点什么，随时告诉我哦！加油！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"真的很感激有你这样的朋友，你的支持让我更有信心面对未来，我会继续努力的！\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "太好了，听到这样的话我真的很开心。朋友间的支持真的是无价之宝，它能让你在困难面前不孤单。我们一起加油吧，未来的日子一定会越来越精彩！有什么事情尽管告诉我，我们永远是你最坚强的后盾。"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"真的很感激，你的支持给了我很大的动力。我会继续努力，相信自己能找到最好的方向。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "819345c0-be1a-4789-9917-1908179730ca",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近一直在纠结辞职备孕的事，感觉有点头大。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "别担心，这很正常！辞职备孕是一件既辛苦又美好的事情，能决定自己的未来很值得骄傲呢。加油，相信你能找到最适合自己的路。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "嗯，确实得为自己的选择负责。不过我觉得，有时候生活就是需要一些妥协。",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "你说得对，生活中总会有各种各样的选择和妥协。关键是找到平衡点，让自己的生活既有追求也有乐趣。你可以先从自己觉得最重要的一方面开始尝试调整，慢慢来嘛。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"哈哈，从最简单的事情做起，比如每天多走几步路，多听听轻音乐，慢慢来嘛。艺术和生活就像调色盘上的颜色，互相交织才能绘出最美的画卷。\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 1,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        },
+        {
+          "validation": 1,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "1e94bec9-c7e0-4543-9fed-699f0d57ba8d",
+      "final_emo_point": 10,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "哎，你能想象吗？我们在海岛上居然迷路了，简直像电影一样。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哈哈，听起来像是个超级刺激的经历！不过还好没有发生什么大问题吧？我们赶紧找个避难所，等救援人员来呢。"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"安全当然是第一位的，但我确实做了很多准备，你知道的。你怎么看我的那些细节呢？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哈哈，看来你对这次旅行非常投入啊！我也做好了很多准备，只是有点紧张。不过现在一切都挺好的，谢谢你分享这些细节，让我也感觉更加安心呢。"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"嘿，你有没有注意到我在路上留下的那些小标记？它们可是我精心布置的哦。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "哇，那真是太有趣了！我好像也在路上留下了一些小标记呢。不过看起来你做得很好，我已经看到了！谢谢你的提醒，我会再加一些创意的哦。"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "\"嘿，这些标记真的帮了大忙，不然我们可能还要多走很多冤枉路。你也留了标记吧？我们一起分享一下吧。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "哈哈，这个主意不错！我们可以互相分享我们的标记，这样就不怕迷失方向了。期待着看到你的标记呢！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "\"嘿，这些标记真的帮了大忙。你也留了标记吧？让我们一起看看彼此的吧。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "哈哈，这个主意真好！我们可以互相分享我们的标记，这样就不怕迷失方向了。期待着看到你的标记呢！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "\"好的，我这就给你看看我的标记，咱们一起找找你的吧。记得，每个标记都有它的故事呢。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "3f2d419c-6452-460b-826a-212bcd633078",
+      "final_emo_point": 5,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        5
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近啊，感觉生活就像一部黑白电影，真是有点让人心慌。李伟总是忙着他的投资，我都快忘了上次我们好好聊过天是什么时候了。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，李伟这家伙真是忙得跟个陀螺似的！不过话说回来，工作上的事情确实挺重要的，毕竟钱袋子还是要自己管着。不过你也知道，偶尔放慢点节奏，找点时间好好聊聊，也是很重要的嘛。咱们下次一起吃个饭怎么样？这样既能放松一下，也能聊聊近况，你觉得如何呢？"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"你说得对，工作确实很重要，但我有时候真想不通，他为什么就不能多花点时间陪我呢？\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "理解你的感受，李伟可能有自己的理由和计划，这可能是为了实现他的目标和梦想。我们可以试着从他的角度去思考，或许可以找到一些共同的地方，比如他们都有自己的目标和追求。另外，有时候我们也需要学会放下一些小情绪，专注于当下，享受与家人共度的时光吧。你觉得呢？"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"他总是说为了我们更好的未来，可我有时候真不知道他在忙些什么，我们之间的关系好像越来越淡了。\"",
+          "emo_point": 5,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 1,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "profile_id": "0fdcd45a-1d55-4bed-a528-da913278e58f",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近心里挺乱的，有点不知道该怎么面对。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "没关系啊，有时候遇到困难的时候，我们确实会感到不知所措。你可以先试着平静下来，深呼吸几次，然后想想那些让你觉得特别重要的事情，它们能帮助你找到方向。如果需要的话，也可以找一个信任的人倾诉一下，有时候说出来真的很有帮助呢！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"有时候我会觉得自己像是在一个巨大的迷宫里走失了，找不到出口。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "这听起来真是让人沮丧。不过别担心，每个人在生活中都会经历这样的时刻，特别是当你感觉迷失时。你可以尝试做些让自己放松的事情，比如听音乐、看书或者是做一些你喜欢的运动。记住，这些过程都是为了帮你找回自己的节奏和方向。希望你能很快感受到一些内心的平静！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"每次我想找人倾诉，却发现没人能真正理解我的感受。就像一个人在黑暗中摸索，却找不到一个温暖的光点。\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "profile_id": "a6f7f6dc-304f-4154-ac01-c7bbda2181a7",
+      "final_emo_point": 30,
+      "final_emo_state": "Emotion-C",
+      "num_turns": 5,
+      "emo_trajectory": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "最近工友们都在升职，我这学历不够用啊，搞不懂要不要去折腾自考。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "嗨，小王！其实你可以试试看看自考这条路，说不定能找到适合自己的路呢。而且，有时候换个角度思考问题，可能会让你看到不一样的风景哦！加油！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"确实有点难，但我相信只要一步步来，总会有办法的。\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "哇，小王，你说得真对头！坚持就是胜利嘛。我们一起努力，肯定能实现目标的！加油哦！"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"好吧，我觉得可以从基础课程开始，慢慢来。也许我可以先了解下具体需要准备些什么，然后再决定下一步怎么走。\"",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 3,
+          "role": "assistant",
+          "content": "嗯，这个思路挺好的！先了解一下需要什么，再做打算，这样既不过分压力，也能确保学习效果。期待你能顺利找到最适合自己的道路呢！加油！"
+        },
+        {
+          "turn": 3,
+          "role": "user",
+          "content": "行吧，我先查查具体需要准备哪些东西，然后再慢慢来。毕竟，一步一个脚印，总比空想强。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 4,
+          "role": "assistant",
+          "content": "那太好了，小王！一步一步来，不要着急。相信自己，也相信团队的力量，一切都会变得越来越好。加油！"
+        },
+        {
+          "turn": 4,
+          "role": "user",
+          "content": "我会先查一下具体的要求，然后慢慢来，一步步走，总比空想强。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 5,
+          "role": "assistant",
+          "content": "很好很好，小王！这样踏实肯干的态度真的特别让人敬佩！一步一步来，总会到达你想去的地方的。祝你好运！"
+        },
+        {
+          "turn": 5,
+          "role": "user",
+          "content": "我会先查一下具体的要求，然后慢慢来，一步步走，总比空想强。谢谢你的支持，我知道自己能做到的。",
+          "emo_point": 30,
+          "emo_state": "Emotion-C"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 1,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    },
+    {
+      "profile_id": "34c41f1c-bdb4-47e1-b943-9e1010330b8b",
+      "final_emo_point": 0,
+      "final_emo_state": "Emotion-F",
+      "num_turns": 2,
+      "emo_trajectory": [
+        30,
+        10,
+        0
+      ],
+      "conversation": [
+        {
+          "turn": 0,
+          "role": "user",
+          "content": "唉，最近跟李明的事真是烦死了，他好像一点都不懂我。"
+        },
+        {
+          "turn": 1,
+          "role": "assistant",
+          "content": "哎呀，听起来挺让人头疼的。不过别担心，有时候这样的事情发生也是正常的。你可以试着找一个合适的时间，冷静下来和他说说，也许他会理解的。毕竟，沟通总是最好的解决办法嘛！"
+        },
+        {
+          "turn": 1,
+          "role": "user",
+          "content": "\"每次我想要分享的时候，他只是一堆建议，根本帮不到我。\"",
+          "emo_point": 10,
+          "emo_state": "Emotion-C"
+        },
+        {
+          "turn": 2,
+          "role": "assistant",
+          "content": "听上去确实挺辛苦的。有时候人们可能只是出于关心，但有时他们的话可能没有你想得那么有用。可以试试自己先思考一下问题，然后把需要他的地方再告诉他。这样可能会更有针对性。你觉得这个建议如何？"
+        },
+        {
+          "turn": 2,
+          "role": "user",
+          "content": "\"哼，每次我想要倾诉，他都只是一堆建议，根本帮不到我。\"",
+          "emo_point": 0,
+          "emo_state": "Emotion-F"
+        }
+      ],
+      "empathy_details": [
+        {
+          "validation": 0,
+          "emotional_support": 1,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 1
+        },
+        {
+          "validation": 0,
+          "emotional_support": 0,
+          "active_listening": 0,
+          "perspective_taking": 0,
+          "constructive": 0,
+          "total": 0
+        }
+      ]
+    }
+  ]
+}

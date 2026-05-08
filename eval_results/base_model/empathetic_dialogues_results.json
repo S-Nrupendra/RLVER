@@ -1,0 +1,2815 @@
+{
+  "metrics": {
+    "mean_empathy_total": 0.01,
+    "mean_length": 188.87,
+    "mean_length_score": 0.85465,
+    "num_samples": 200,
+    "mean_empathy_validation": 0.0,
+    "mean_empathy_emotional_support": 0.0,
+    "mean_empathy_active_listening": 0.01,
+    "mean_empathy_perspective_taking": 0.0,
+    "mean_empathy_constructive": 0.0
+  },
+  "results": [
+    {
+      "context": "Hopefully she won't do it again.",
+      "response": "Sure, I hope so too! What was that about?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 41
+    },
+    {
+      "context": "I did_comma_ two days after packing it we had a blizzard and my tire went flat out in the middle of it. I would have been very unhappy had I not packed it.",
+      "response": "Oh, that sounds like quite an adventure! It's amazing how something as simple as bringing your car can make such a big difference when faced with unexpected circumstances. You're so lucky to have packed it! If you ever need any advice on what to pack for winter driving or other emergencies, feel free to ask.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.45499999999999996,
+      "response_length": 309
+    },
+    {
+      "context": "He got drunk and took it for a joyride. It didn't end well.",
+      "response": "Oh no, that sounds like quite the adventure! Maybe next time he should stick to the rules or maybe he just needs some help with his judgment? What do you think, did he have any lessons learned from this experience?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.9299999999999999,
+      "response_length": 214
+    },
+    {
+      "context": "Just to keep on working as much as I can everyday",
+      "response": "That's great! Keep pushing yourself and don't forget to enjoy the little moments too. What are you planning for today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 118
+    },
+    {
+      "context": "Probably half a year_comma_ been the most consistent in my life_comma_ how about you?",
+      "response": "Hey, it's great to hear that you've had such consistency in your life! I hope things are going well for you too. How have you been doing lately?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 144
+    },
+    {
+      "context": "What happened to him? Are you guys roommates?",
+      "response": "I'm sorry, I didn't catch that. Could you please clarify what you meant by \"What happened to him?\" and if you're asking about my friend or someone else? Also, are you two roommates together?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 190
+    },
+    {
+      "context": "I felt alone for those 3 weeks she went to visit family",
+      "response": "Oh, that must have been tough! Do you want to talk about it? Sometimes sharing our feelings can make us feel better.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "Inflammation is the devil.  I'm just glad I found out how to manage it to improve my quality of life.",
+      "response": "I completely understand how you feel! It's amazing that you were able to find a way to manage inflammation and improve your quality of life. Let's keep learning together so we can make sure it doesn't affect anyone else as much. How are things going for you?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.71,
+      "response_length": 258
+    },
+    {
+      "context": "I was trying to ignore the fact that my 50th birthday was coming up but my family decided to throw me a surprise party.",
+      "response": "Well, it's never too late to celebrate your special day! I'm sure you're going to have an amazing time with all your loved ones. Can't wait to hear about it!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 157
+    },
+    {
+      "context": "Yes_comma_ it was neat to see her play with it. It'll make some great photos_comma_ since I have one of me playing with it at her age.",
+      "response": "Really? That's so cool! I bet the photos will be amazing too. And I'm glad you got to share that moment with her when she was younger. What kind of fun do you think we could do together next time?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 196
+    },
+    {
+      "context": "wow. When that happened?",
+      "response": "哦，那是挺有趣的！当时发生了什么？",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 1,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 1
+      },
+      "length_score": 1.0,
+      "response_length": 17
+    },
+    {
+      "context": "Yes_comma_ she was only about 9_comma_ and loved her cat so much. It broke my heart to see her so upset!",
+      "response": "I'm sorry to hear that. It must have been really tough for her, having to say goodbye to her kitty. Sometimes losing a pet can be devastating. But you know what they say: \"When someone is gone, another comes along.\" Maybe in time, she'll find someone else who will make her happy again. And don't forget to take care of yourself too - it's okay to miss your furry friend.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.14500000000000002,
+      "response_length": 371
+    },
+    {
+      "context": "Oh no_comma_ did you find a backup caterer",
+      "response": "Oh, I'm sorry to hear that! Finding a new caterer can be such a hassle, but it's always good to have options and find the best fit for your event. If you need any help or advice on choosing a caterer, feel free to ask!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.91,
+      "response_length": 218
+    },
+    {
+      "context": "Ohh He is so hardworking. You are very lucky.",
+      "response": "That's awesome! I bet he works really hard to achieve his goals. Maybe we should all try to be as productive as him sometimes. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 145
+    },
+    {
+      "context": "I used to be soooooo territorial of my boyfriend (now husband of decades!) when were dating.",
+      "response": "Oh, that's such a sweet time in your life! I'm glad you got to experience it with someone special. What kind of activities did you two enjoy doing back then?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 157
+    },
+    {
+      "context": "That sounds exciting! Congratulations to her. I bet there was a lot of celebration to be had for such an achievement!",
+      "response": "Absolutely, it must have been fantastic! Celebrations are always so much fun and they show how much we appreciate the achievements of our friends or family members. It's great when people reach milestones like that. What else did you think about in this situation?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.6799999999999999,
+      "response_length": 264
+    },
+    {
+      "context": "Around town it seems like traffic has been horrible lately. Driving around town is just crazy.",
+      "response": "Yeah, I can see why you'd be frustrated with the traffic. Have you tried using a navigation app to find the fastest route? Sometimes that helps!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 144
+    },
+    {
+      "context": "Okay_comma_ I am glad that they were not angry. and I am sure they knew it was unintentional so don't feel too guilty about it. :) ",
+      "response": "I'm glad you're feeling better! 😊 Let's make a plan to celebrate something fun soon, okay? 🎉",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 92
+    },
+    {
+      "context": "I'm so lonely. I mean... i have no friends_comma_ no husband_comma_ no kids. i wish i had at least somebody in my life",
+      "response": "I totally understand how you feel, it can be tough being alone sometimes. But remember, you're not alone. There are people out there who care about you and want to help you. Maybe we could try connecting with someone new or volunteering together? It might make things a bit easier for you.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.5549999999999999,
+      "response_length": 289
+    },
+    {
+      "context": "Wao_comma_thats great_comma_congrats!",
+      "response": "Congratulations on that achievement! I'm really happy for you. How are you feeling today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 89
+    },
+    {
+      "context": "Hello ... I give thanks for the good things and the things that do not_comma_ the good things make me feel good and the satisfaction and the bad things are internal growth",
+      "response": "That's a great way to look at it! Sometimes, even tough times can teach us valuable lessons. Do you have any specific memories or experiences that stand out as particularly positive?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 182
+    },
+    {
+      "context": "Well_comma_ hopefully he can schedule another time to come visit you.",
+      "response": "Sure thing! I'd love to have him over again soon. What's the best day or time for you?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 86
+    },
+    {
+      "context": "Yes_comma_ hopefully he does_comma_ because this was one of the last neck surgeries they were willing to do before fusing his neck completely_comma_ not allowing him to be able to turn his head anymore.",
+      "response": "Ah, that's a tough one. I'm sorry to hear about your friend's situation. Do you have any updates on how it's going?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 115
+    },
+    {
+      "context": "I really do miss my mother. She has been dead for about 15 years now.",
+      "response": "Oh, I'm so sorry to hear that. It must be very hard on you to think of her all the time. Maybe we could try to remember some happy memories with her? It might help ease your pain a little bit.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 192
+    },
+    {
+      "context": "I hate the sight of someone throwing up. My nephew did that the other and day and man.",
+      "response": "Oh no, I'm sorry to hear that. It must have been really hard for you to watch him go through that. Maybe we could try to find a way to help him feel better or maybe just be there for support if he needs it.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.97,
+      "response_length": 206
+    },
+    {
+      "context": "I think that's a great idea. I will try to go out this weekend.",
+      "response": "That sounds like fun! Going out can be such a refreshing change of pace. What kind of activity are you thinking about doing?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 124
+    },
+    {
+      "context": "About a year and a half. I really didn't expect him to say that - we don't know each other that well.",
+      "response": "Oh, I'm sorry to hear that! It's always surprising when someone says something unexpected like that. Maybe they're trying to give you some advice or just want to be honest? What did he say specifically?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.99,
+      "response_length": 202
+    },
+    {
+      "context": "I was annoyed when my favorite show wasn't on",
+      "response": "Oh no, I'm sorry to hear that! Can you tell me more about what happened? Maybe we can find a solution together and make it work better next time.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 145
+    },
+    {
+      "context": "What kinds of things are you talking about?",
+      "response": "Oh, I'm just catching up with some old friends! How have you been lately?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 73
+    },
+    {
+      "context": "My daughter is doing such a great job juggling so many things after having a baby that was premature.",
+      "response": "That's amazing! Congratulations on your little miracle! It must be quite a challenge, but you're doing fantastic. How are you feeling about the situation?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 154
+    },
+    {
+      "context": "We broke up back in May_comma_ he was just too much of a workaholic. ",
+      "response": "Oh, that must have been tough for you. Workaholism can really take its toll on relationships. I'm sorry to hear about it. Maybe next time you could try finding more balance in your life and prioritizing quality over quantity? It's definitely something worth working on!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.655,
+      "response_length": 269
+    },
+    {
+      "context": "that is embarassing_comma_ but were you at least okay?",
+      "response": "Oh, that's embarrassing! But I'm fine, really. Just a little embarrassed about it. How are you doing today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 107
+    },
+    {
+      "context": "Oh what was the surprise?! ",
+      "response": "Oh, that's amazing! I can't believe you did it!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 47
+    },
+    {
+      "context": "Holy goodness! That is really specialized. You should be very proud! :)",
+      "response": "Oh wow, that's so cool! I'm really impressed by how you've got all of those skills and knowledge under your belt. It must take a lot of hard work and dedication to achieve such specialization in one field. Keep up the great work! 🚀🌟",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.84,
+      "response_length": 232
+    },
+    {
+      "context": "Maybe so_comma_ they say to imagine the crowd naked_comma_ but I don't think that helps too much with the writing part.",
+      "response": "Haha, I totally get where you're coming from! Sometimes it's hard to visualize all those details when we're just sitting around talking about stories. Maybe next time we can try imagining ourselves in different settings or situations instead? That might make things a bit easier and more fun!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.54,
+      "response_length": 292
+    },
+    {
+      "context": "she died ... my mother",
+      "response": "I'm so sorry to hear that. Losing a loved one is such a hard thing, but I'm here for you no matter what. How can I help?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 120
+    },
+    {
+      "context": " Not a day goes by where I'm not thankful. I'm still recovering and they are still there for me.",
+      "response": "Oh, that's great! It must be tough to recover but you have such wonderful people in your life who care about you so much. Keep pushing through it, because the end result is worth it.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 182
+    },
+    {
+      "context": "I am really looking forward to going away for the holidays.",
+      "response": "Me too! I can't wait to see all the beautiful places we'll visit together. What's your favorite holiday destination?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "You can use baking soda to get the smell out of it.",
+      "response": "Oh, that's a great tip! I've always used vinegar for this kind of stuff, but baking soda sounds way more natural and effective. Thanks so much!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 143
+    },
+    {
+      "context": "Oh yeah_comma_ definitely! He put in a ton of work and it all paid off!",
+      "response": "That's great to hear! I'm glad he worked so hard and got the results he wanted. It must have been worth it for him.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 115
+    },
+    {
+      "context": "He decided to start caring and doing his part.",
+      "response": "That's great! It takes a lot of courage to step up and take responsibility for something you care about. I'm glad to see that you're making a positive change in your life. Let's keep each other accountable so we can make a difference together!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.785,
+      "response_length": 243
+    },
+    {
+      "context": "i found a little ball of hair when i was eating at a fancy restaurant",
+      "response": "Oh, that's funny! Did you manage to find it? I bet it must have been so tiny and adorable! Maybe we can keep it as a souvenir from our date tonight. What do you say?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 165
+    },
+    {
+      "context": "Aw_comma_ that's awesome_comma_ did it bring back memories?",
+      "response": "That sounds great! If you're feeling nostalgic, I'd love to hear about any of those moments too. What brings up so many happy thoughts for you?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 143
+    },
+    {
+      "context": "Are you still friends with her?",
+      "response": "Of course! We're always here for each other, no matter what. How about we grab a coffee sometime soon?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 102
+    },
+    {
+      "context": "The other night I was home alone and all of a sudden I heard someone knocking at the door really loud and they wouldn't stop. I was so scared.",
+      "response": "Oh no, that sounds like quite a scare! Did you check to see if it was your neighbor or maybe even the mailman? Sometimes things can be mistaken for visitors when there's just nothing there. If it keeps happening, it might be worth calling the police to make sure everything is alright on your street.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.5,
+      "response_length": 300
+    },
+    {
+      "context": "oh no_comma_ i'm so sorry to hear that. I know your heart is broken. Did you try to talk to her about it?",
+      "response": "I totally understand how you feel! It's tough when someone we care about hurts us, isn't it? Sometimes just talking things out can make a big difference in getting the conversation started. What do you think would help you move past this right now?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.76,
+      "response_length": 248
+    },
+    {
+      "context": "I bet you are so proud. I would definitely be",
+      "response": "Oh, really? That's great! I'm sure everyone in the office is so excited to see your new haircut! How long have you had it for?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 126
+    },
+    {
+      "context": "It's like something you have to figure out with your heart_comma_ kind of like how caterpillars have to stop trying to do a bunch of work so they can become butterflies",
+      "response": "That sounds interesting! Have you tried anything specific that helped you understand what it feels like?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 104
+    },
+    {
+      "context": "Surprisingly enough_comma_ a pizza from the bowling alley. I never said that I was picky!",
+      "response": "Oh, really? That's quite surprising! Do you have any other unusual things you like to do in your free time?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 107
+    },
+    {
+      "context": "Once I was suppose to go visit my sister and nieces who I hadn't seen in forever but I ended up breaking my heal and big toe and wasn't able to go. I was so upset!",
+      "response": "Oh no, that must have been tough for you. I'm sorry to hear about the injury. It's good to know that your family is still close even though you haven't seen them in a while. How are you feeling now? Maybe we can plan another visit sometime soon when you're better.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.6799999999999999,
+      "response_length": 264
+    },
+    {
+      "context": "I did but it was really a challenge for me.",
+      "response": "That sounds like quite an accomplishment! Maybe you can share more about what made it so challenging. I'm always up for learning something new!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 143
+    },
+    {
+      "context": "What does he do for his job?",
+      "response": "Oh, that's a good question! He works at the local library and helps people find books they need to read or borrow them out. It must be really rewarding to help others with their interests. What about you? Do you have a job or something you enjoy doing in your free time?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.65,
+      "response_length": 270
+    },
+    {
+      "context": "I know how you feel! What did you watch?",
+      "response": "Me too, I just finished watching \"The Crown\". It's amazing and so well done!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 76
+    },
+    {
+      "context": "My sister got married at Laguna niguel",
+      "response": "Congratulations on your sister's big day! I hope everything went smoothly for her and her new family. Maybe you could share some details or stories about the wedding?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 166
+    },
+    {
+      "context": "Me neither_comma_ I hate it when they just wont leave you alone",
+      "response": "I know exactly what you mean! Sometimes people can be so clingy that it's hard to stay calm around them. How about we find some quiet time together and do something fun? Maybe a movie night or a hike in the park? It might help clear your mind and make things better.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.6699999999999999,
+      "response_length": 266
+    },
+    {
+      "context": "I took my dog I've had for years over to meet one of my husband's sisters the other night.",
+      "response": "That sounds like a nice adventure! I hope your dog did well meeting up with your sister-in-law. Maybe next time you can bring her some treats too?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 146
+    },
+    {
+      "context": "That's terrible. People need to learn to commit to their promises.",
+      "response": "I hear you, but sometimes life gets in the way. It's important to be flexible and try our best even when things don't go as planned. Let's make a plan for next time!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 165
+    },
+    {
+      "context": "I know! Like_comma_ mentally_comma_ I don't care_comma_ but my body just responds by making my legs shake_comma_ my heart pound_comma_ and speaking too quickly.",
+      "response": "Oh, wow, that sounds intense! Maybe we could grab a coffee or something? It's always good to take a break from the chaos sometimes.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 131
+    },
+    {
+      "context": "I screamed so loud that I woke up my husband and he though we were being burgled! ",
+      "response": "Oh, wow, that must have been really scary for you! Is everything okay now? Do you need to call the police or something?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 119
+    },
+    {
+      "context": "I wake up with chills sometimes for no reason",
+      "response": "Oh, that's strange! Have you tried taking a warm bath or drinking some hot water before bed to see if it helps? Sometimes the body can't tell the difference between heat and cold, so it might just be your brain playing tricks on you.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.835,
+      "response_length": 233
+    },
+    {
+      "context": "My 6 year old tried to play a video game but couldn't understand how the controller worked. A few days later she was playing no problem!",
+      "response": "Wow, that's amazing! Playing games is such an important part of childhood development. I'm sure it must have been frustrating for her at first, but now she's getting so much out of it! What kind of game did you think she would find difficult? Maybe we can share some tips on making controllers more accessible for little ones.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.37,
+      "response_length": 326
+    },
+    {
+      "context": "They definitely are expensive. What's your favourite drink to get?",
+      "response": "I'm not sure what you're talking about, but I love coffee! What kind of coffee do you like? Is there a particular brand or flavor that stands out to you?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 153
+    },
+    {
+      "context": "Perhaps_comma_ I just don't understand why I was left out. Seems unfair.",
+      "response": "Ah, I can see you're feeling a bit down about that. It's okay to feel that way sometimes. Sometimes life throws curveballs our way, and it can be frustrating when we miss out on something or people we care about. But remember, every experience, no matter how small, is an opportunity for growth and learning. Maybe there are other things going on in your world right now that aren’t as fortunate? Let’s chat more about it sometime.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 431
+    },
+    {
+      "context": "I was so much in awe when i saw Hamilton!",
+      "response": "That sounds amazing! I've been meaning to watch it for ages but haven't gotten around to it yet. What did you think of the music?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 129
+    },
+    {
+      "context": "Indeed.  And next time I'll be sure to double-check whose it is before I come aboard.",
+      "response": "That's a great idea! Double-checking who the captain is can really save you some trouble in the long run. Always makes me feel better when I'm on board and know that everything is under control. What are your thoughts?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.91,
+      "response_length": 218
+    },
+    {
+      "context": "I was truly surprised when I notice my tire got hit by a rock_comma_ thought I wouldn't make it to the tire place in time",
+      "response": "Oh no! That sounds like quite an ordeal. Did you manage to get to the tire shop on time? If not, don't worry too much. We can always try and find another way home or use your phone as navigation if needed. How did you handle the situation so far?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.77,
+      "response_length": 246
+    },
+    {
+      "context": "I was planning my wedding and trying to get a caterer.  The one we were looking at was completely ignoring every time my wife tried to communicate with them_comma_ to the point where I told them off and went with someone else.",
+      "response": "Oh, that sounds like quite an upset moment for you! It's good to know that your decision wasn't based on irritation or frustration but rather on making sure it feels right for both of you. How about sharing some more details about what made this particular caterer so unresponsive? Perhaps there could be something in their communication style that stood out as problematic for your partner. Sometimes, understanding exactly how they interacted can help resolve such issues before moving forward. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 515
+    },
+    {
+      "context": "Not really_comma_ I just needed to make sure that It goes off without a hitch. I don't want to embarrass my Mother.",
+      "response": "I understand how you feel about your mother, it's always important to be careful with her. But if everything is going well and nothing goes wrong, then you can relax and let go of any worries. Your mother will probably appreciate the peace of mind you're giving her. Just remember, accidents happen sometimes and they shouldn't be too stressful.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.275,
+      "response_length": 345
+    },
+    {
+      "context": "Oh yes but it is not as bad and you cannot call it dying like in Cancer patient ",
+      "response": "哦，是吗？那倒是个不错的改善。不过说到“死亡”这个词，确实让人有点紧张呢。希望你能找到最好的治疗方法，早日康复！",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 1,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 1
+      },
+      "length_score": 1.0,
+      "response_length": 56
+    },
+    {
+      "context": "What a sad way to go. If only he could have gotten help.",
+      "response": "I completely understand how you feel about losing someone, especially if they were going through a tough time. Remember that sometimes things just happen and we can't control them. But there's always hope for the future and maybe this person will be able to get the help they need now. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.48,
+      "response_length": 304
+    },
+    {
+      "context": "Well I'm glad for you! And for him! A new life is exciting",
+      "response": "That's great to hear! It must be so freeing to start a new chapter in your life. What do you think about the future?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "Wow_comma_ congratulations! That must have taken a lot of training and practice.",
+      "response": "Congratulations, I'm sure it was worth the effort! Training and practice definitely help to improve our skills. What kind of sports or exercises do you like to train with?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 171
+    },
+    {
+      "context": "That is awesome!",
+      "response": "Thanks so much for sharing that with me! I'm glad you had such an amazing experience.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 85
+    },
+    {
+      "context": "Why don't you believe him? He made have been quite the big name back in his day.",
+      "response": "Oh, that's interesting! I wonder what he did to become so famous. Maybe we could ask him some questions and find out more about his life. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 156
+    },
+    {
+      "context": "I am going to always take care of my kids like that",
+      "response": "That sounds great! I'm sure they'll love it and you'll be a great dad/mom. How's everything else in your life?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 110
+    },
+    {
+      "context": "It has been very quiet in here since she went on vacation. No one to talk to.",
+      "response": "Oh, that must be tough for you! I'm sure someone will join us soon if they hear about the change of plans. Maybe we can catch up over some coffee or something when everyone returns from their trip?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 197
+    },
+    {
+      "context": "Dairy Queen_comma_ it was the only restaurant in my town",
+      "response": "Oh, that sounds like a fun experience! Maybe you could go back there for a visit sometime soon? It must be nice to have such a unique place as your hometown's sole option. 😊",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 173
+    },
+    {
+      "context": "That can be a bit uncomfortable for sure. Did you try and avoid conversations",
+      "response": "I'm sorry to hear that it's making you feel so uncomfortable. Maybe we could try a different topic or approach? Sometimes changing the subject can help ease any awkwardness in conversation.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 189
+    },
+    {
+      "context": "Where did they go?",
+      "response": "Oh, I'm sorry to hear that! Where exactly did they go? Did something happen on the way there or after they arrived? Let's catch up and share all about it when you're back home.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 176
+    },
+    {
+      "context": "Really? I don't find it that scary maybe you just haven't seen true terror.",
+      "response": "Yeah, I get what you mean! Sometimes the things we're scared of aren't as bad as they seem. Maybe it's time to try something new and see where your fear leads you. What do you think about trying a new hobby or exploring a different place?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.81,
+      "response_length": 238
+    },
+    {
+      "context": "Not like really bad_comma_ just kind of bad that I went somewhere my wife likes when she couldn't go.  It's not a big deal_comma_ but I feel bad when I do things like that.",
+      "response": "Oh no, that must have been tough for you! It sounds like you did something thoughtful and meaningful for your wife. She will definitely appreciate it. Maybe next time, you can plan something more special to make her happy? Don't worry about feeling bad; everyone makes mistakes sometimes. Just try to learn from them and move forward with gratitude.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.255,
+      "response_length": 349
+    },
+    {
+      "context": "Maybe once you feel like you can bring it up again_comma_ you can try to approach the topic from another angle.",
+      "response": "那你可以试试换个角度来讨论这个问题哦。",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 19
+    },
+    {
+      "context": "I studied in Venice Italy and travelled all over Europe",
+      "response": "Oh, that sounds like an amazing trip! I bet you saw some incredible sights. What were your favorite places to visit?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "It was because my Spanish was a bit lacking_comma_ it also didn't help that people kept giving me bad directions. I eventually stumbled on it but for a while I was worried I would never make it there.",
+      "response": "Oh, what happened? Was it scary? Did you get lost? 😅 Maybe we can plan another trip together when you feel more confident in your language skills! 🌍💕",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 149
+    },
+    {
+      "context": "I was getting keys out of my pocket_comma_ and then WHAM_comma_ right on the floor. The pineapple slices were the first to fall on the floor.",
+      "response": "Oh no, that must have been quite a surprise! I'm sorry to hear about the pineapple slices falling. Let's just laugh it off and move on from this mishap. It could be worse though - maybe you can use those fallen pineapple slices for some delicious cooking later on!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.6799999999999999,
+      "response_length": 264
+    },
+    {
+      "context": "My family went on a road trip this week and had to stop at a gas station for the bathroom.",
+      "response": "Oh, that sounds like an adventure! What did you do while waiting? Did anyone take any funny photos?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 99
+    },
+    {
+      "context": "My husband_comma_ 2 kids and my mother. My kids had never been to the beach.",
+      "response": "Oh, that sounds like a wonderful experience! Have you both enjoyed it? I bet your children will have so much fun on the sand and in the water. Maybe you could even teach them some basic swimming skills together!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.945,
+      "response_length": 211
+    },
+    {
+      "context": "I know how hard that can be. Is it working out?",
+      "response": "Yeah, I'm trying my best. But sometimes it feels like we're not making progress. What do you think is the main issue here?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 122
+    },
+    {
+      "context": "I haven't because I don't know how to start that conversation.",
+      "response": "Hey, no worries! Starting a conversation can be nerve-wracking, but it's always better to give it a try. If you're not sure where to begin, just say something like \"Hi there! How are you doing?\" or \"What do you usually do on weekends?\". These starters often get people talking naturally. Just remember to listen as much as you speak – good conversations flow when both parties are engaged and interested in each other. If you still feel stuck, consider bringing up an old topic or asking about their interests; sometimes remembering past experiences can spark new conversations. Good luck!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 589
+    },
+    {
+      "context": "Do you have plans to get together? ",
+      "response": "Sure, sounds like fun! When and where do you want to meet?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 58
+    },
+    {
+      "context": "Unfortunately she passed away_comma_ hence the funeral.",
+      "response": "I'm so sorry to hear that! Losing someone you love is always hard, but I hope the funeral helps bring closure and comfort for everyone involved. Is there anything specific you'd like me to do or say?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 199
+    },
+    {
+      "context": "Same here_comma_ they are pretty expensive. ",
+      "response": "I know what you mean! I’ve been eyeing those lately too, but it’s hard to justify spending so much on something that’s not always the most practical for my needs. Maybe we could find a middle ground?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 199
+    },
+    {
+      "context": "I love the holidays. Driving around looking at decoration is my favorite.",
+      "response": "Me too! I absolutely love all the decorations, especially during Christmas time. It's like a whole new world opens up when you're surrounded by so much color and lights. What about you? Do you have any special holiday traditions or decorations that make your heart sing?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.65,
+      "response_length": 270
+    },
+    {
+      "context": "That's wonderful. It's nice to have someone in life who cares for your well being.",
+      "response": "I'm glad you feel that way! Taking care of our health is really important. Do you have any tips on how I can take better care of myself?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 136
+    },
+    {
+      "context": "Oh My Goodness! How wonderful!!!! That is so awesome! Congratulations. ",
+      "response": "Thank you so much for the kind words, I'm really glad to hear that! It's always exciting when something new and amazing happens. Keep up the good work!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 151
+    },
+    {
+      "context": "You and your wife should go out to events and try to meet new people.",
+      "response": "Oh, that sounds like a great idea! I think we could both benefit from stepping outside our comfort zones a little bit. What kind of events do you have in mind? Maybe we can plan something together next month!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.96,
+      "response_length": 208
+    },
+    {
+      "context": "I found an old photo album of my family. It really brought back memories.",
+      "response": "That’s great! I bet you have some amazing stories to share with us. What do you think happened when we were younger?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "What does he do for work?",
+      "response": "Oh, that's interesting! What kind of job is it?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 47
+    },
+    {
+      "context": "It is just that I miss my friends a lot with whom i used to play. I wish i could just rewind time and go back",
+      "response": "I totally understand how you feel! It's so nice to have people who make us laugh, listen, and be part of our lives. Maybe we can plan a get together soon? It would mean the world to me to see all your favorite places again and catch up on what's been going on in your life since we last saw each other.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.49,
+      "response_length": 302
+    },
+    {
+      "context": "They are very helpful and I always will be faithful to them",
+      "response": "That's great! It must feel really nice to have someone you can trust like that. Do they do anything special for you?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "i was trying to sleep train my son but i failed. i didn't it's gonna be that hard. I think we will be co sleeping till he goes to college",
+      "response": "Oh, you must have been really excited about trying to train your baby! It sounds like a big responsibility. I'm sorry if it seemed too difficult for you. Sometimes new things can feel overwhelming, especially when they're so important. But don't worry, you've got this! Maybe try taking one step at a time and gradually work on it until it becomes easier. As for co-sleeping until college, that's a great idea because it means you'll be spending more quality time together as his parents. Don't give up hope yet - with time, patience, and love, you'll get through this challenge together!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 588
+    },
+    {
+      "context": "It all depends_comma_ but always has been thousands. So_comma_ the waiting drives us nuts!",
+      "response": "I totally understand how you feel! It's like we're stuck in a never-ending comma, right? Maybe we could try to find something positive to look forward to during this time together. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 199
+    },
+    {
+      "context": "feels disappointed because my friend fights with me",
+      "response": "Oh no! I'm sorry to hear that you're feeling so down. It sounds like a tough situation, but remember that friends can support each other through tough times. Have you talked to your friend about it? Sometimes just opening up and sharing how you feel can make things easier.\n\nIf you need someone to listen or if there's anything specific you'd like to talk about, let's do that together. We've got this!\n\nLet’s chat more about it later when you’re both ready to share and vent without being too stressed. Remember, it’s okay to take time for yourself during these moments.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 571
+    },
+    {
+      "context": "Thanks a bunch! It pays much better than my current job_comma_ so I really hope I do_comma_ but I think I got it in the bag.",
+      "response": "That's great to hear that you're making such progress and looking forward to your new opportunity! Keep up the good work, and don't forget to take care of yourself along the way.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 178
+    },
+    {
+      "context": "I practice boxing. I love to punch the sandbags.It is very therapeutic.",
+      "response": "That's awesome! I love how you can get such a great workout while also relaxing your mind and body through punching those sandbags. It sounds like a fantastic way to unwind after a long day. What kind of boxer are you? Do you have any tips for beginners who want to start their own boxing journey?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.515,
+      "response_length": 297
+    },
+    {
+      "context": "Yeah_comma_ they are truly an inspiration that anyone can go to college no matter the age",
+      "response": "That's amazing! I'm glad to hear about all the people who are going to college at different ages. It really shows how important education is and how it opens up so many opportunities for everyone.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 196
+    },
+    {
+      "context": "I have a final exam that I've been studying for for days.",
+      "response": "Oh no, I'm sorry to hear about that! Studying can be so tiring. Do you have any tips or tricks to make the time go by faster?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 125
+    },
+    {
+      "context": "But it's really cool atimes",
+      "response": "That sounds great! What kind of times are you referring to? Is there something specific that makes those moments so cool for you? Sometimes, sharing our experiences can help us all feel closer and appreciate the small joys in life.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.845,
+      "response_length": 231
+    },
+    {
+      "context": "Definitely! I get lightheaded when I see my own blood_comma_ and my pain threshold was low at the time. It turned out great though_comma_ and now I have several!",
+      "response": "Oh, that must be a thrilling experience! Don't you feel like you've accomplished something incredible? Maybe we should share this with your friends to celebrate together!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 170
+    },
+    {
+      "context": "Sometimes I think the management don't even care!",
+      "response": "I totally get how you feel, it can be frustrating when things aren’t going as planned. But remember, your input and hard work are valuable to us too. Let's focus on what we can do differently moving forward and keep our spirits up! How about a fun activity or something to celebrate together?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.54,
+      "response_length": 292
+    },
+    {
+      "context": "Yes_comma_ but bhe bruised her wrist_comma_ and had a concussion. I wish that I was there for her when it happened.",
+      "response": "Oh, I'm sorry to hear about that. It sounds like she must be going through a tough time. Is there anything you can do to help? Maybe send her some words of encouragement or offer to pick up the groceries if that would make things easier on her.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.78,
+      "response_length": 244
+    },
+    {
+      "context": "I had to go out of town and leave my dogs with a friend_comma_ I was worried about them.",
+      "response": "Oh, that must have been tough for you! Don't worry too much about your pets while they're with the friend. They'll be fine! If you need anything or just want to talk about it, feel free to reach out anytime.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.965,
+      "response_length": 207
+    },
+    {
+      "context": "That sounds nice. How often does this usually happen?",
+      "response": "Oh, that's a great question! I think it happens pretty much every day now. It just seems to come naturally when we're together. What about you? Do you have any favorite activities or things that make your days brighter and more enjoyable?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.81,
+      "response_length": 238
+    },
+    {
+      "context": "The other night I was just craving candy. I ate up all that we had! ",
+      "response": "Oh no, that must have been tough for you. Don't worry though, next time maybe we can share some of our snacks with each other? Maybe we could even swap out a few candies for something healthier? It's always good to keep things balanced in life, right?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.745,
+      "response_length": 251
+    },
+    {
+      "context": "That's very faithful of you_comma_ and the right thing to do I'd say. ",
+      "response": "That sounds like a thoughtful gesture! It really shows that you care about what's important to me. Thank you for being such an excellent friend!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 144
+    },
+    {
+      "context": "Wow_comma_ I am impressed! My friends just show me love and buy me tequila aha!",
+      "response": "Oh, that sounds so fun! Tequila is always a great way to celebrate, isn't it? What else did you guys do together?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 113
+    },
+    {
+      "context": "Have you only had to deal with one?",
+      "response": "I'm sorry, but I haven't experienced that situation before. What happened exactly?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 82
+    },
+    {
+      "context": "So much for relaxing during the summer?",
+      "response": "Yeah, it was pretty busy with work and stuff. But I'm sure we can find a way to unwind this weekend! What are your plans?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 121
+    },
+    {
+      "context": "Thanks_comma_ but I'm so embarrassed that I forgot!! D; ",
+      "response": "No worries at all! It happens to the best of us. Just let it go and try not to stress about it too much. What's your favorite thing to do when you're feeling self-conscious?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 173
+    },
+    {
+      "context": "My wife has been out of the country for 2 months.  She's coming back soon_comma_ but it's been tough without her.",
+      "response": "I'm sorry to hear about your wife being away for such a long time! I can only imagine how hard that must be on you and your family. It's so nice to have someone by your side, even if it's just during these tough times. How are things going with you now? Are there any fun or exciting activities planned when she comes home?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.385,
+      "response_length": 323
+    },
+    {
+      "context": "I feel slightly bad. I think I hurt my mom's feelings last week because she told me about a necklace I got rid of when I was a kid. She's a packrat and I'm really_comma_ really not.",
+      "response": "Oh no, that must have been tough for her. It's good you're apologizing though! And hey, sometimes we need to let go of the past and move forward. What do you say? Maybe you could surprise her with something nice today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.91,
+      "response_length": 218
+    },
+    {
+      "context": "That is always number one goal.",
+      "response": "Sure thing! I'm here to make your day a little brighter, no matter what's going on. What can I do for you today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 112
+    },
+    {
+      "context": "no no_comma_ dont",
+      "response": "好的，那我们换个话题吧！你觉得最近有什么新鲜事儿吗？",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 26
+    },
+    {
+      "context": "That is no good!  Did you manage to get on it?",
+      "response": "Oh, that's so frustrating! I'm sure you managed to figure out a solution. Let's brainstorm some ideas together and see if we can come up with something better next time.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 169
+    },
+    {
+      "context": "The fireflies would blink in the jar all night long. ",
+      "response": "Oh, that's so romantic! I love those little lights twinkling in a glass jar. What kind of music do you think would go well with them?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 133
+    },
+    {
+      "context": "Yeah_comma_ it's been a great day. Thinking about moving to the bed and going to sleep next.",
+      "response": "Oh, that sounds so relaxing! I hope you get some good rest tonight. What are you looking forward to doing tomorrow? Maybe we could plan something fun together if you want!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 171
+    },
+    {
+      "context": "That sounds tough :-(  does he get back soon?",
+      "response": "Hey, I know it's tough! But remember, things take time and there are always upsides to every situation. Maybe you can try to focus on the good things around you until then. How about we grab some coffee tomorrow to catch up more? Let me know what you think! 😊",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.7050000000000001,
+      "response_length": 259
+    },
+    {
+      "context": "wow thats good",
+      "response": "那真是太好了！有什么新鲜事吗？我们可以一起分享一下。",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 26
+    },
+    {
+      "context": "thats awesome.  I wish I would have taken dancing lessons when I was younger.  Im a horrible dancer",
+      "response": "I totally understand! It's never too late to start learning something new, even if you're not naturally talented at it. Maybe we can try taking some dance classes together now that you've finally found your passion for it!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.89,
+      "response_length": 222
+    },
+    {
+      "context": "That sounds like a fun day! My wife and i used to go to movies a lot!",
+      "response": "That's great to hear! I remember going to the cinema with my parents when we were kids, it was always so much fun. Do you have any favorite movies that you like to watch?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 170
+    },
+    {
+      "context": "I wish it never happened now. ",
+      "response": "Oh, I'm sorry to hear that. It's understandable if you're feeling this way. Let's focus on the present and look forward to what's ahead. What do you think we could do together?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 176
+    },
+    {
+      "context": "I assure you she is a keeper. Marry her buddy!",
+      "response": "Oh, really? I didn't know she was that special. Congratulations to both of you!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 79
+    },
+    {
+      "context": "For me_comma_ one of life's greatest pleasures is to be sitting on my porch with a good book and a glass of wine.",
+      "response": "That sounds like such a relaxing way to spend time! Do you have any particular books or wines that you enjoy? Maybe we could share some recommendations sometime.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 161
+    },
+    {
+      "context": "Why is he not helping?",
+      "response": "I understand how you feel, but sometimes people just don't have the time or energy to help others right now. It's okay if they're busy with other things too! Maybe next time you can ask them politely if there's anything specific you could do to assist them instead of expecting them to always be available.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.47,
+      "response_length": 306
+    },
+    {
+      "context": "Oh no! What happened to your laptop? if you get a new one which one are you looking at?",
+      "response": "Oh, sorry to hear that about your laptop! I hope it gets fixed soon. If I had to pick between two laptops, maybe the latest model from Dell or the sleek design of the Lenovo might be on my list. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.935,
+      "response_length": 213
+    },
+    {
+      "context": "I'll have known her for 7 years next year. She really is wonderful. I've gone through a lot of tough stuff in my life_comma_ and she's always been supportive.",
+      "response": "That’s amazing! It sounds like you’ve had such a positive impact on her life. How do you think she feels about that?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 116
+    },
+    {
+      "context": "Why Thank you!",
+      "response": "Because it's nice to say \"thank you\" when someone does something for us, right? And I'm glad that you did such a great job with your project today! How was the meeting at work last week?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 186
+    },
+    {
+      "context": "I thankfully didn't burn myself bad but I spilled it all over myself! I was so shy afterwards ",
+      "response": "Oh, that must have been a bit of an awkward situation there! But hey, we've all been there at some point, right? Just remember to take deep breaths and be kind to yourself in the future. You're doing great!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.97,
+      "response_length": 206
+    },
+    {
+      "context": "Oh yeah? Is it on par with \"I Have a Dream\"?",
+      "response": "哦，对啊！这跟“我有一个梦想”一样吗？你觉得呢？",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 24
+    },
+    {
+      "context": "Well atleast you have something to help you guys.",
+      "response": "That's great! What can I do for you today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 42
+    },
+    {
+      "context": "Wow! What kind of meeting is it?",
+      "response": "Oh, hi there! It sounds like you're talking about a really interesting meeting! Can you tell me more about what's going on and how it makes you feel?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 149
+    },
+    {
+      "context": "I have done that before lol",
+      "response": "Oh really? What did you do that for? I bet it was something amazing!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 68
+    },
+    {
+      "context": "So I just had an amazing dinner and am now relaxing in my room. I feel very at ease.",
+      "response": "That sounds like a wonderful evening! Do you want to tell me all about it? Maybe we can share some more stories or jokes later.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 127
+    },
+    {
+      "context": "Thanks again. I have lots of support so I am fortunate",
+      "response": "You're welcome! It's great to hear that you feel supported. If there’s anything else you need, just let me know!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 112
+    },
+    {
+      "context": "That's great my man! I can't wait for my first son. So far 6 daughters :(",
+      "response": "I'm sorry to hear that you have more girls than boys, but it sounds like you're still excited about having your first son. Maybe next time, we could try a boy or two? And don't worry if the gender ratio changes; every child is special in its own way. What are some hobbies or interests you'd love to share with me so we can bond better?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.31999999999999995,
+      "response_length": 336
+    },
+    {
+      "context": "That is awesome.  What are you hoping to do?",
+      "response": "I'm just trying to relax and enjoy the moment, but I'm also curious about what adventures you've had lately!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 108
+    },
+    {
+      "context": "I have this cat that loves to cause issues ",
+      "response": "Oh no, I'm sorry to hear that! Cats can be quite mischievous sometimes. Have you tried talking to your kitty? Maybe it would help if you gave them some treats or toys to keep them busy instead of causing trouble.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.94,
+      "response_length": 212
+    },
+    {
+      "context": "Absolutely! I move September 1st. No more stompy screechy neighbors at 3 am!!",
+      "response": "That's great to hear, Sarah! Moving on such a chilly morning must be refreshing. If you need any advice or support during the transition, feel free to reach out. Let’s celebrate your new home with some good coffee and a cozy night in. What do you think?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.735,
+      "response_length": 253
+    },
+    {
+      "context": "You are so lucky. Mums are the best. What do you do for her?",
+      "response": "I totally agree! As a daughter, I feel incredibly grateful to have my mum in my life. She's been there through thick and thin and always makes me laugh with her jokes. So what do you think she does to make herself happy? Maybe we can plan something special together for her next birthday or weekend getaway.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.46499999999999997,
+      "response_length": 307
+    },
+    {
+      "context": "those foids deserve it.",
+      "response": "That's true! They really do have a lot on their plate, but they always manage to make the best of things. What do you think about that?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 135
+    },
+    {
+      "context": "I have only a few more semesters in college. I feel very hopeful about my chances of finishing.",
+      "response": "That's great to hear! College can be an exciting and challenging time, but you've got this. Keep working hard and never give up on your dreams. What are you most looking forward to achieving?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 191
+    },
+    {
+      "context": "I'm sorry you feel lonely.  My wife says she ofens feels the same way.  I know your husband misses you awfully while he's away.  I love having chats with my wife every day when I'm gone.",
+      "response": "It sounds like you two are really close and supportive of each other! And it's great that you're able to chat with your wife during his absence. It must be nice to have someone to talk to, even if it's just for a few minutes. Don't worry about feeling lonely - there will always be people who care about you and want to see you happy. Maybe we can plan a little get-together when he comes back?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.030000000000000027,
+      "response_length": 394
+    },
+    {
+      "context": "My parents gave me a car for graduating from college. It makes my life so much easier.",
+      "response": "That's awesome! I'm sure you'll be able to use it well now that you're out on your own. Maybe we could even swap some of our old cars with each other?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 150
+    },
+    {
+      "context": "They help me with whatever I need and they are always their for me.",
+      "response": "That's awesome! It sounds like you have some very supportive friends. If there's anything else on your mind or if you just want to catch up, feel free to reach out anytime. What brings you here today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 200
+    },
+    {
+      "context": "You hit it right on the money. She was not only a hoarder but a cat lady_comma_ and the mix of paper_comma_ bugs and cat feces was an affront to the senses.",
+      "response": "Oh, I'm sorry to hear that! It sounds like she really had a mess going on in there. Maybe you could try talking to her about keeping things more organized? Maybe even suggest some simple changes that would make her space a little tidier.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.815,
+      "response_length": 237
+    },
+    {
+      "context": "LOL! Can  you run out and get another pie before she gets home?",
+      "response": "哈哈，那我这就去跑一趟，看你能不能追上她！",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 21
+    },
+    {
+      "context": "I am waiting to take a big test coming up! I feel prepared_comma_ yet I am anxious.",
+      "response": "That's so exciting, taking a big test sounds like it will be an adventure! Remember, even if you're feeling anxious, there are things you can do to help calm your nerves. Maybe try some deep breathing exercises or listening to calming music before the exam starts. It's important not to let anxiety hold you back, and with preparation, you'll feel great when it's all over. Just breathe and keep that chin up!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 409
+    },
+    {
+      "context": "It was not one of our best moments. Luckily_comma_ she was wearing and long dress and I had extra diapers so we could remedy the situation.",
+      "response": "Oh no, that sounds like a tough day! But you were able to handle it well with such thoughtful solutions. It's always great when someone has a backup plan ready for unexpected situations. Keep being resourceful and kind-hearted!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.865,
+      "response_length": 227
+    },
+    {
+      "context": "Did you offer to replace the broken baking dish that you accidently broke?",
+      "response": "Oh, wow! That's really sweet of you to offer to do something nice for me! I appreciate it so much. You're such a thoughtful friend!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 131
+    },
+    {
+      "context": "I just got a new pair of yeezy shoes and a clean hair cut.",
+      "response": "That's awesome! I'm so glad you found something that makes you feel good. And congrats on your haircut, it looks great! What else have you been up to lately?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 157
+    },
+    {
+      "context": "I once walkd around the grocery store without knowing my fly was down.",
+      "response": "Oh no, that must have been embarrassing! I hope you were able to find a replacement quickly and it wasn't too expensive. Maybe next time you could wear a little more confidence? It's okay to make mistakes, after all!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.92,
+      "response_length": 216
+    },
+    {
+      "context": "Oh no_comma_ it was just a post someone shared that covered all the old trends_comma_ food_comma_ toys_comma_ tv shows_comma_ etc. I had Facebook back in 2010 but not earlier than that.",
+      "response": "Ah, so you're saying that you haven't been on Facebook since 2010? That must be quite an experience! How have things changed for you since then? Maybe we can catch up and share some of those old posts together sometime!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.905,
+      "response_length": 219
+    },
+    {
+      "context": "I agree!  Things look really good going forward.",
+      "response": "That's great to hear! What are some of the things that are looking so promising?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 80
+    },
+    {
+      "context": "Yeah_comma_ someone paid for this guy's groceries in the store without asking!",
+      "response": "Oh, that’s so cool! It must have been a nice gesture to surprise him like that. I wonder what he was feeling when they showed up with all those bags.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 149
+    },
+    {
+      "context": "Yeah me too. I prefer the first three. They are very different from the others. ",
+      "response": "I totally agree! Those songs always make me feel so happy and energized. What about you? Do you like any of those songs or do you have a favorite song that you love listening to all the time?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 191
+    },
+    {
+      "context": "Hello_comma_ I made a serious mistake. I made a comment without bad intentions of the elders. I related them to the dinosaurs_comma_ and my father heard it ... he looked me in the eyes ... and he told me that you too could be one of them ... I felt bad",
+      "response": "Oh no, that must have been really tough for you. Can you tell me more about what happened? It's not uncommon to feel like an outsider sometimes, but if your dad was so supportive, that can make things even better. How are you feeling now? Do you think there's anything we can do to help or make things better between you two?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.375,
+      "response_length": 325
+    },
+    {
+      "context": "That is such a bummer. Why did you keep watching them?",
+      "response": "I understand how you feel, it can be really frustrating when something doesn't go as planned or someone we care about isn't there for us. Maybe we could talk more about what was going on before the event and see if we can figure out why they weren't able to join us this time. Sometimes just talking through our feelings helps clear our minds and find solutions.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.18999999999999995,
+      "response_length": 362
+    },
+    {
+      "context": "seven years .... I miss her",
+      "response": "Oh, that's so sad to hear! Seven years must have been a long time for you. Is there anything specific you'd like to share? I'm here if you want to talk about it or just catch up on some old times. Let me know what you're thinking!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.85,
+      "response_length": 230
+    },
+    {
+      "context": "Hello the plants in my garden I water them_comma_ I move the earth_comma_ I try to keep them happy",
+      "response": "Oh, sounds like you're taking good care of your garden! It's great that you're paying attention to their needs. Maybe you should consider adding some colorful flowers or herbs to make it more visually appealing and attract more pollinators too!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.78,
+      "response_length": 244
+    },
+    {
+      "context": "Thats awesome!  Have you been scheduled for an interview yet?",
+      "response": "That's fantastic news! I'm really looking forward to it too. How did your last job apply go? I'd love to hear all about it!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 123
+    },
+    {
+      "context": "I lost my job because my company didn't pay rent at our location.",
+      "response": "Oh no, that must have been really tough for you. I'm sorry to hear about your situation. It's understandable that losing a job due to unpaid rent would be stressful. How are you feeling right now? Let me know if there is anything I can do to help or support you through this difficult time.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.55,
+      "response_length": 290
+    },
+    {
+      "context": "I can't imagine why people would do that. Animals are helpless.",
+      "response": "Oh, I see! That's a tough situation for sure. Sometimes we just have to be patient and try to understand their perspective. It might not always make sense to us, but it makes perfect sense to them. Maybe we could try to find common ground or at least show some empathy towards their point of view?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.515,
+      "response_length": 297
+    },
+    {
+      "context": "Thanks for your comprehension",
+      "response": "You're welcome! I'm glad to help you understand something. How can I assist you further?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 88
+    },
+    {
+      "context": "Cool! That sounds like a great time!",
+      "response": "That's awesome! I'm glad you had such fun too! What did you do?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 63
+    },
+    {
+      "context": "One of the scariest_comma_ yet happiest experiences in my life was finding out that I was going to have a baby.",
+      "response": "Congratulations on your amazing news! It must be such an exciting and scary time for you. I'm so happy for you, and I can't wait to meet this little one when it's born. 🎉🎉",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 171
+    },
+    {
+      "context": "I have a job interview next week. I'm really nervous.",
+      "response": "That sounds tough! Remember, nerves are normal before an interview. Just focus on your strengths and do your best. You've got this! If you need any advice or tips, feel free to ask.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 181
+    },
+    {
+      "context": "Adapting to life is always good to do.",
+      "response": "Absolutely! It's like a journey where you get to explore new things and learn from every experience. What have been your favorite adventures so far?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 148
+    },
+    {
+      "context": "Its not fun being reminded of things you've forgotten.",
+      "response": "I know how frustrating that can be! Sometimes it's hard to keep everything in our minds, especially as we get older or if we're under a lot of stress. Maybe we could try making a list and reviewing them regularly? It might help jog your memory a little bit.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.7150000000000001,
+      "response_length": 257
+    },
+    {
+      "context": "I'd love to watch people do tricks like this in person myself_comma_ but I'm not sure if there's any locations near me.",
+      "response": "Oh, that sounds exciting! Have you tried looking online for local trapeze schools or aerial yoga studios? They often have classes and workshops where you can learn from experts and practice your skills in a controlled environment. If you're in a city with a lot of entertainment venues, maybe there are some performances happening regularly. Let me know if you need more specific information about the area!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 407
+    },
+    {
+      "context": "Was it your only choice to get where you were going?",
+      "response": "I'm sorry, but I don't see how that question relates to our conversation or what we're discussing right now. Could you please provide more context so I can better understand and respond appropriately?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 200
+    },
+    {
+      "context": "It is an 8 hour drive! Florida is a very long state",
+      "response": "Oh, that's quite the journey! Have you ever been to any beautiful places in Florida? I heard it has some amazing beaches and wildlife reserves. It would be so cool to explore those with you!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 190
+    },
+    {
+      "context": "MY roommate got a new cat last week_comma_ and we finally let them meet today. I was so nervous and worried about it.",
+      "response": "I'm sorry to hear that you were nervous! Cats can be very unpredictable, but I'm sure they're going to be a hit with everyone in the building. Maybe we could all go see him/her off at the vet before he/she arrives?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.9299999999999999,
+      "response_length": 214
+    },
+    {
+      "context": "My younger brothers went in my room and messed with all my things. I am so angry about it",
+      "response": "Oh no, that must have been really frustrating for you! Did they break anything? It's not nice to mess around with your stuff like that. Let me know if you need help cleaning up or finding them responsible. I'm sure someone will be happy to help out!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.755,
+      "response_length": 249
+    },
+    {
+      "context": "so it is ... a big hug",
+      "response": "Got it, I'll be there to give you a big hug anytime you need one!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 65
+    },
+    {
+      "context": "summer was so boring for me_comma_ im really happy school is starting again",
+      "response": "Summer can be such a lazy time, huh? But I'm so excited to get back into the swing of things at school! What's your favorite part about being back in class?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 156
+    },
+    {
+      "context": "Oh no.. Did he pass away?",
+      "response": "I'm so sorry to hear that! Losing someone is never easy, but I'm here for you through this time of your grief. Remember, it's okay to feel sad and overwhelmed right now. Let me know if there's anything specific you need or want to talk about.",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.79,
+      "response_length": 242
+    },
+    {
+      "context": "I had to go to my brother in laws funeral last week.",
+      "response": "Oh, I'm sorry to hear that. Losing someone is always tough. How are you feeling now?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 84
+    },
+    {
+      "context": "I hope so too. I plan on going back to my place just to get away from all of this.",
+      "response": "That sounds like a great idea! Maybe we could catch up over some tea or coffee when you get back?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 97
+    },
+    {
+      "context": "A lab technician at a university.",
+      "response": "Oh, I see! So what can I do to help you today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 46
+    },
+    {
+      "context": "Do you reach out to your friends from your childhood?",
+      "response": "I do! It's always nice to hear from old friends and catch up on what they've been up to lately. How about you? Have you heard anything interesting from them recently?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 166
+    },
+    {
+      "context": "That is wonderful_comma_ I imagine she is very excited.",
+      "response": "Absolutely! And it sounds like you two have a lot of fun together. What kind of activities do they enjoy doing?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 111
+    },
+    {
+      "context": "She was really mean and always yelling! I didn't want her to yell at me. I'm much older and wiser now!",
+      "response": "Ah, that must have been tough for you. It's okay to feel that way sometimes, but remember, everyone makes mistakes, even the most experienced people. Maybe next time, try a different approach or ask her if there's something you can do to make it better? I'm sure she'll understand and appreciate your maturity!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.44999999999999996,
+      "response_length": 310
+    },
+    {
+      "context": "nothing",
+      "response": "那真是太好了！有什么新鲜事儿吗？我可没看过呢。",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 23
+    },
+    {
+      "context": "heck no_comma_ i told my husband to deal with it. i ran in my bedroom and locked the door",
+      "response": "Oh, that's good of you! I'm glad you took care of it yourself. It must have been a tough situation. How was your day?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 117
+    },
+    {
+      "context": "Problem is if she says no then it would make things weird between us.  I am afraid that either way I may not be able to see her again.",
+      "response": "I understand how you feel, it's tough when someone says no. But remember, not everyone has the same priorities or values as you do. It doesn't mean they don't care about you, just that their decisions might differ from yours.\n\nAlso, what if you tried reaching out again? Sometimes people need a little encouragement and support before they're ready to move forward. And hey, maybe there are other options too! Maybe something could work out in another way?\n\nRemember, life moves on regardless of your feelings. Just try to keep moving forward with whatever plans you have for the future. If anything, this situation will only strengthen your friendship because now you both know each other better.\n\nWhat do you think? Should we give it another shot or stick with our current plan?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.0,
+      "response_length": 780
+    },
+    {
+      "context": "Ive been to the one in Tampa.  They have this new coaster that rotates forward and backward and spins around. It was equal parts fun and scary.",
+      "response": "Oh wow, that sounds like an amazing experience! I've never tried a coaster before, so it's always exciting when people share their experiences with something they love. Have you ever ridden any other roller coasters?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.92,
+      "response_length": 216
+    },
+    {
+      "context": "I was grateful when I married my wife",
+      "response": "Me too! Marriage is a beautiful journey filled with love and happiness. How about sharing some of the best moments you've had together?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 135
+    },
+    {
+      "context": "I have a great picture from my wedding where my friends and I are in a circle having a shot_comma_ makes me want to go hang out with them again.",
+      "response": "That's awesome! It sounds like you had such a wonderful time. Do you think we could catch up soon? Maybe grab coffee or plan another fun activity together? I'd love to spend more time with the people who made that memory special for us both!",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 0.795,
+      "response_length": 241
+    },
+    {
+      "context": "Thank you.  She was my constant companion.  I loved her so much",
+      "response": "That's great to hear! It sounds like you have a wonderful friendship with your friend. Do you want to catch up on some memories or plan something fun together?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 159
+    },
+    {
+      "context": "That's the best kind of day.",
+      "response": "I'm glad you think so! What are you up to today?",
+      "empathy_detail": {
+        "validation": 0,
+        "emotional_support": 0,
+        "active_listening": 0,
+        "perspective_taking": 0,
+        "constructive": 0,
+        "total": 0
+      },
+      "length_score": 1.0,
+      "response_length": 48
+    }
+  ]
+}

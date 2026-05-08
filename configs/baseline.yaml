@@ -1,0 +1,72 @@
+# ╔═══════════════════════════════════════════════════════════════════════╗
+# ║  RLVER Multi-Dim — BASELINE (Scalar Emotion Only)                    ║
+# ║  Original RLVER reward: R = 1.0 * R_emotion                         ║
+# ╚═══════════════════════════════════════════════════════════════════════╝
+
+run_name: "rlver_baseline"
+seed: 42
+
+# ── Agent model (trained with LoRA) ──
+model:
+  name: "Qwen/Qwen2.5-1.5B-Instruct"
+
+# ── LoRA config ──
+lora:
+  r: 16
+  alpha: 32
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+  dropout: 0.05
+
+# ── SAGE simulator (emotion evaluator + user simulator) ──
+sage:
+  model_name: "Qwen/Qwen2.5-7B-Instruct"
+  load_in_4bit: true
+  max_new_tokens: 400
+  temperature: 0.5
+
+# ── NLI model for coherence ──
+nli:
+  model_name: "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
+
+# ── Reward weights: BASELINE = scalar emotion only ──
+reward:
+  alpha: 1.0    # R_emotion
+  beta: 0.0     # R_coherence
+  gamma: 0.0    # R_empathy
+  delta: 0.0    # R_length
+
+# ── Data paths ──
+data:
+  train_profiles: "data/train_profile.jsonl"
+  test_profiles: "data/test_profile.jsonl"
+  openings_path: "data/train_openings.jsonl"
+
+# ── Training ──
+training:
+  use_think: false
+  reward_turns: 3          # reduced from 5 to fit in time budget
+  max_train_samples: 150   # subsample to fit time budget with num_generations=3
+  num_epochs: 1
+  batch_size: 2
+  gradient_accumulation: 8
+  learning_rate: 1.0e-5
+  max_completion_length: 256
+  clip_range: 0.2
+  num_generations: 3
+  generation_temperature: 0.7
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  kl_coeff: 0.04
+  logging_steps: 1
+  save_steps: 50
+  save_total_limit: 3
+  report_to: "wandb"
+
+output_dir: "outputs/baseline"
